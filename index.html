@@ -1,0 +1,1570 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0,viewport-fit=cover,interactive-widget=resizes-content"/>
+<meta name="theme-color" content="#111111"/>
+<meta name="color-scheme" content="light"/>
+<title>Jhoan Perfumería — Decants originales en Perú</title>
+<meta name="description" content="Decants originales y dupes de alta perfumería en presentación de 5 ml y 10 ml. Hawas, Khamrah, Asad, Yara, Club de Nuit, Al Haramain y más desde S/ 10."/>
+<link rel="canonical" href="https://decantsp3ru.github.io/Jhoan/"/>
+<meta property="og:type" content="website"/>
+<meta property="og:locale" content="es_PE"/>
+<meta property="og:site_name" content="JHOAN PERFUMERÍA"/>
+<meta property="og:title" content="Jhoan Perfumería — Perfumes originales y dupes desde S/ 10"/>
+<meta property="og:description" content="Elige tus decants en 5 ml o 10 ml. Envío por Shalom a todo el Perú o contraentrega."/>
+<meta property="og:url" content="https://decantsp3ru.github.io/Jhoan/"/>
+<link rel="icon" href="logo.png"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,600&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+<style>
+:root{
+  --g1:#faf6ee;
+  --g2:#efe6d2;
+  --g3:#d6c39e;
+  --g4:#5c5244;
+  --ink:#000;
+  --gold:#c89b3c;
+  --gold-2:#f1d28a;
+  --dark:#12100e;
+  --cream:#fffaf0;
+  --rose:#b86b77;
+  --ease:cubic-bezier(.22,.8,.2,1);
+  --st:env(safe-area-inset-top,0px);
+  --sb:env(safe-area-inset-bottom,0px);
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html{scroll-behavior:smooth;scroll-padding-top:5.2rem;color-scheme:light}
+body{
+  margin:0;color:#1a1612;
+  font-family:'Hanken Grotesk',system-ui,-apple-system,sans-serif;
+  overflow-x:hidden;
+  padding-left:env(safe-area-inset-left,0px);
+  padding-right:env(safe-area-inset-right,0px);
+  background:
+    radial-gradient(1200px 500px at 85% -10%, rgba(241,210,138,.35), transparent 60%),
+    radial-gradient(900px 400px at -10% 20%, rgba(184,107,119,.12), transparent 60%),
+    #fffdf8;
+}
+button,input,select{font:inherit;color:var(--ink)}
+button{background:none;border:0;padding:0;cursor:pointer;touch-action:manipulation;-webkit-user-select:none;user-select:none}
+input,select{font-size:16px}
+.hidden{display:none!important}
+.serif{font-family:'Cormorant Garamond',Georgia,serif}
+.wrap{max-width:80rem;margin:0 auto;padding:0 clamp(1rem,4vw,2rem)}
+.brand{font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);font-weight:700;margin:0;line-height:1.2}
+.h2{font-family:'Cormorant Garamond',serif;font-weight:700;font-size:clamp(1.8rem,4.6vw,2.7rem);line-height:1.03;margin:.2rem 0 0;color:#17130f}
+
+/* Promo rotativa superior */
+.promo-rotator{
+  background:linear-gradient(90deg,#0f0d0b,#231a12 45%,#0f0d0b);
+  color:#f6e7c8;
+  border-bottom:1px solid rgba(241,210,138,.35);
+  overflow:hidden;
+}
+.promo-track{display:flex;align-items:center;justify-content:center;min-height:2.2rem;padding:.35rem .8rem;gap:.6rem;text-align:center}
+.promo-slide{font-size:.74rem;font-weight:600;letter-spacing:.03em;display:none;align-items:center;gap:.45rem}
+.promo-slide.is-on{display:inline-flex;animation:fadeSlide .45s var(--ease)}
+.promo-slide b{color:#ffd777}
+@keyframes fadeSlide{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}
+
+/* Splash */
+#splash{position:fixed;inset:0;z-index:200;background:#0c0a09;color:#fff;display:grid;place-items:center;transition:opacity .55s ease,visibility .55s ease;animation:splashFallback 2.2s forwards}
+#splash.done{opacity:0;visibility:hidden;pointer-events:none;display:none}
+@keyframes splashFallback{0%,80%{opacity:1;visibility:visible}100%{opacity:0;visibility:hidden;pointer-events:none}}
+.splash-inner{text-align:center;display:flex;flex-direction:column;align-items:center;gap:.8rem}
+.splash-brand{font-family:'Cormorant Garamond',serif;font-size:clamp(2.1rem,7vw,3.4rem);letter-spacing:.22em;font-weight:700;color:#ffe6b0}
+.splash-line{height:1px;background:linear-gradient(90deg,transparent,#f1d28a,transparent);width:0;animation:sline 1s .2s var(--ease) forwards}
+.splash-sub{font-size:.7rem;letter-spacing:.35em;color:#d9c49a}
+@keyframes sline{to{width:9rem}}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.45rem;height:2.7rem;min-height:44px;padding:0 1.2rem;border:1px solid #000;border-radius:999px;font-size:.8rem;font-weight:700;text-decoration:none;transition:transform .15s,background .2s,color .2s}
+.btn:active{transform:scale(.97)}
+.btn-solid{background:linear-gradient(180deg,#1c1611,#0e0b09);color:#ffe8b8;border-color:#2a1f14;box-shadow:0 8px 20px -12px rgba(200,155,60,.7)}
+.btn-gold{background:linear-gradient(180deg,#f3d791,#c89939);color:#1a1207;border-color:#a97f2b}
+.btn-ghost{background:#fffaf0;color:#1a1612;border-color:var(--g3)}
+.link{font-size:.76rem;text-decoration:underline;text-underline-offset:3px;color:var(--g4);min-height:44px;display:inline-flex;align-items:center;padding:0 .4rem}
+
+/* Header */
+.hdr{position:sticky;top:0;z-index:40;background:rgba(16,13,11,.95);border-bottom:1px solid rgba(241,210,138,.28);padding-top:var(--st);backdrop-filter:blur(12px)}
+.hdr-in{height:4.2rem;display:flex;align-items:center;justify-content:space-between;gap:.8rem}
+.logo-wrap{display:flex;align-items:center;gap:.6rem;text-decoration:none;min-width:0}
+.logo-img{height:2.5rem;width:auto;object-fit:contain;border-radius:8px;background:#fff;padding:2px 4px}
+.logo-fallback{width:2.4rem;height:2.4rem;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle at 30% 30%,#f1d28a,#8b641f);color:#1a1207;font-family:'Cormorant Garamond',serif;font-weight:700;font-size:1.25rem;border:1px solid #ffe6b0}
+.logo{font-size:1.1rem;font-weight:700;letter-spacing:.18em;text-decoration:none;color:#ffe6b0;white-space:nowrap;font-family:'Cormorant Garamond',serif;line-height:1}
+.logo small{display:block;font-family:'Hanken Grotesk',sans-serif;font-size:.54rem;letter-spacing:.3em;color:#cdb684;font-weight:600;margin-top:2px}
+.hdr-actions{display:flex;align-items:center;gap:.45rem}
+.free-pill{display:none;align-items:center;gap:.35rem;height:2.3rem;padding:0 .85rem;border-radius:999px;border:1px solid rgba(241,210,138,.55);background:rgba(241,210,138,.12);color:#ffe6b0;font-size:.68rem;font-weight:700;text-decoration:none;white-space:nowrap}
+@media(min-width:720px){.free-pill{display:inline-flex}}
+.cart-btn{display:inline-flex;align-items:center;gap:.45rem;height:2.45rem;min-height:42px;padding:0 .95rem;border-radius:999px;background:linear-gradient(180deg,#f3d791,#c89939);color:#1a1207;font-size:.78rem;font-weight:800;border:1px solid #a97f2b}
+.badge{display:inline-grid;place-items:center;min-width:1.3rem;height:1.3rem;padding:0 .35rem;border-radius:999px;background:#12100e;color:#ffe6b0;font-size:.7rem;font-weight:800}
+.badge.bump{animation:bump .45s var(--ease)}
+@keyframes bump{40%{transform:scale(1.5)}100%{transform:scale(1)}}
+
+/* Hero compacto */
+.hero{
+  padding:clamp(1.2rem,3.5vw,2.2rem) 0;
+  border-bottom:1px solid var(--g2);
+  background:
+    radial-gradient(700px 280px at 80% 20%, rgba(241,210,138,.35), transparent 65%),
+    linear-gradient(180deg,#fffdf8,#f8efe0);
+}
+.hero-grid{display:grid;gap:1.2rem;align-items:center}
+@media(min-width:900px){.hero-grid{grid-template-columns:1.25fr .75fr}}
+.hero-badge{display:inline-flex;align-items:center;gap:.4rem;padding:.24rem .68rem;border-radius:999px;background:#17130f;color:#ffe6b0;font-size:.63rem;font-weight:700;letter-spacing:.08em;border:1px solid rgba(241,210,138,.45)}
+.h1{font-family:'Cormorant Garamond',serif;font-weight:700;font-size:clamp(1.95rem,5.5vw,3.3rem);line-height:.98;margin:.45rem 0 0;color:#16120d}
+.h1 em{display:block;font-style:italic;color:#a97922}
+.lede{max-width:36rem;font-size:.88rem;line-height:1.5;color:var(--g4);margin:.6rem 0 0}
+.cta{display:flex;flex-wrap:wrap;gap:.55rem;margin-top:.95rem}
+.stats{display:grid;grid-template-columns:repeat(3,auto);gap:1.2rem;margin-top:1.1rem;padding-top:.75rem;border-top:1px solid var(--g2)}
+.stats strong{display:block;font-family:'Cormorant Garamond',serif;font-size:1.35rem;line-height:1;color:#16120d}
+.stats span{font-size:.68rem;color:var(--g4)}
+.hero-art{
+  position:relative;border-radius:16px;padding:.85rem;border:1px solid rgba(200,155,60,.35);
+  background:linear-gradient(145deg,#15110d,#2a1f14 55%,#15110d);
+  box-shadow:0 18px 36px -22px rgba(15,10,5,.65);
+  color:#f7e7c4;text-align:center;
+}
+.hero-art img{width:100%;height:auto;max-height:165px;object-fit:contain;display:block;margin:0 auto;background:#fff;border-radius:10px;padding:.45rem}
+.hero-art .art-cap{font-size:.7rem;color:#dcc390;text-align:center;margin:.5rem 0 0;letter-spacing:.04em}
+
+/* Barra de pestañas principal (Opción 2) */
+.tabs-wrap{
+  position:sticky;top:calc(4.2rem + var(--st));z-index:35;
+  background:rgba(255,253,248,.94);backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--g2);
+  padding:.65rem 0;
+}
+.tabs-nav{
+  display:flex;gap:.45rem;overflow-x:auto;scrollbar-width:none;
+  align-items:center;
+}
+.tabs-nav::-webkit-scrollbar{display:none}
+.tab-btn{
+  flex:0 0 auto;display:inline-flex;align-items:center;gap:.35rem;
+  min-height:40px;padding:0 .95rem;border-radius:999px;
+  border:1px solid var(--g3);background:#fff;color:#2a2219;
+  font-size:.78rem;font-weight:700;white-space:nowrap;
+  transition:background .18s,color .18s,border-color .18s,transform .12s;
+}
+.tab-btn:active{transform:scale(.97)}
+.tab-btn[aria-selected="true"]{
+  background:linear-gradient(180deg,#1c1611,#0e0b09);
+  color:#ffe8b8;border-color:#2a1f14;
+  box-shadow:0 8px 18px -12px rgba(20,14,6,.6);
+}
+.tab-count{
+  font-size:.66rem;padding:.08rem .42rem;border-radius:999px;
+  background:var(--g2);color:#3a2e1f;font-weight:700;
+}
+.tab-btn[aria-selected="true"] .tab-count{
+  background:rgba(241,210,138,.22);color:#ffe8b8;
+}
+
+.tab-panel{display:none;animation:panelIn .28s var(--ease)}
+.tab-panel.is-active{display:block}
+@keyframes panelIn{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+
+/* Secciones */
+.seccion{padding:clamp(1.3rem,3.8vw,2.3rem) 0;border-bottom:1px solid var(--g2)}
+.seccion-alt{background:linear-gradient(180deg,#fbf5ea,#f4ead8)}
+
+/* Promo tarjetas (3 ofertas de la semana) */
+.promo-grid{display:grid;gap:.8rem;margin-top:.85rem}
+@media(min-width:720px){.promo-grid{grid-template-columns:repeat(3,1fr)}}
+.promo-card{
+  position:relative;overflow:hidden;border-radius:16px;padding:1rem;
+  border:1px solid rgba(200,155,60,.4);
+  background:linear-gradient(145deg,#1a140e,#332415);
+  color:#f9e9c8;box-shadow:0 16px 30px -20px rgba(40,25,5,.65);
+}
+.promo-card::after{content:"";position:absolute;inset:-40% -20% auto auto;width:180px;height:180px;border-radius:50%;background:radial-gradient(circle,rgba(241,210,138,.35),transparent 65%);pointer-events:none}
+.promo-card h3{margin:.2rem 0 .3rem;font-family:'Cormorant Garamond',serif;font-size:1.35rem;line-height:1.05;color:#ffe8b8}
+.promo-card p{margin:0 0 .7rem;font-size:.75rem;line-height:1.45;color:#dfcaa1}
+.promo-card button{
+  height:38px;padding:0 .95rem;border-radius:999px;font-size:.72rem;font-weight:800;
+  background:linear-gradient(180deg,#f3d791,#c89939);color:#1a1207;border:1px solid #a97f2b;
+}
+.promo-price{font-family:'Cormorant Garamond',serif;font-size:1.65rem;font-weight:700;color:#ffe8b8;line-height:1}
+.promo-price s{font-size:.85rem;color:#b7a07a;font-family:'Hanken Grotesk',sans-serif;font-weight:500;margin-left:.35rem}
+
+/* Pasos & Proceso */
+.pasos-grid{display:grid;gap:.85rem;margin-top:.85rem}
+@media(min-width:760px){.pasos-grid{grid-template-columns:repeat(3,1fr)}}
+.paso{padding:1.05rem;border:1px solid var(--g2);border-radius:14px;background:#fff;box-shadow:0 10px 24px -18px rgba(90,60,20,.35)}
+.paso-num{font-family:'Cormorant Garamond',serif;font-size:1.85rem;font-weight:700;line-height:1;color:#b3862c}
+.paso h3{font-size:.88rem;margin:.3rem 0 .2rem}
+.paso p{font-size:.76rem;color:var(--g4);margin:0;line-height:1.42}
+
+.proceso-grid{display:grid;gap:1.5rem;align-items:center}
+@media(min-width:860px){.proceso-grid{grid-template-columns:.82fr 1.18fr;gap:2.2rem}}
+.proceso-media{position:relative;aspect-ratio:9/16;max-width:280px;width:100%;margin:0 auto;border-radius:14px;overflow:hidden;background:#000;box-shadow:0 16px 34px -16px rgba(0,0,0,.45);border:1px solid rgba(200,155,60,.35)}
+.proceso-media video{width:100%;height:100%;object-fit:cover;display:block;background:#000}
+.video-fallback{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.6rem;padding:1.1rem;text-align:center;background:#14110d;color:#f6e6c4;font-size:.76rem;line-height:1.45}
+.video-fallback code{background:#2a2116;padding:.15rem .45rem;border-radius:6px;font-size:.72rem}
+.proceso-txt h2{font-family:'Cormorant Garamond',serif;font-size:clamp(1.6rem,4vw,2.15rem);line-height:1.1;margin:.35rem 0 .7rem}
+.proceso-txt p{font-size:.86rem;line-height:1.55;color:var(--g4);margin:0 0 .65rem;max-width:34rem}
+
+/* Arma tu combo */
+.arma-top{display:flex;flex-direction:column;gap:.65rem;margin:.85rem 0}
+.arma-controls{display:flex;flex-wrap:wrap;gap:.55rem;align-items:center}
+.arma-search{width:100%;max-width:22rem;height:42px;padding:0 .95rem;border:1px solid var(--g3);border-radius:999px;outline:none;background:#fff}
+.arma-select{height:42px;padding:0 .85rem;border:1px solid var(--g3);border-radius:999px;background:#fff;font-size:.78rem;font-weight:600;outline:none}
+.arma-filters{display:flex;flex-wrap:wrap;gap:.38rem}
+.flt-chip{min-height:36px;padding:0 .8rem;border:1px solid var(--g3);border-radius:999px;font-size:.74rem;font-weight:700;background:#fff;transition:background .15s,color .15s,border-color .15s}
+.flt-chip[aria-pressed=true]{background:linear-gradient(180deg,#1c1611,#0e0b09);color:#ffe8b8;border-color:#2a1f14}
+.arma-count-bar{font-size:.74rem;color:var(--g4);display:flex;align-items:center;justify-content:space-between;gap:.5rem}
+.arma-reset{font-size:.74rem;font-weight:700;text-decoration:underline;color:#8a641f}
+
+.arma-layout{display:grid;gap:1rem}
+@media(min-width:1024px){.arma-layout{grid-template-columns:1fr 19rem;align-items:start}.arma-summary{display:flex!important;position:sticky;top:8.2rem}}
+.arma-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:.6rem}
+@media(min-width:640px){.arma-grid{grid-template-columns:repeat(3,1fr)}}
+@media(min-width:1200px){.arma-grid{grid-template-columns:repeat(4,1fr)}}
+
+.arma-card{border:2px solid var(--g2);border-radius:14px;overflow:hidden;background:#fffdf8;cursor:pointer;transition:border-color .15s,transform .12s,box-shadow .2s;box-shadow:0 8px 20px -14px rgba(90,60,20,.25);display:flex;flex-direction:column}
+.arma-card:hover{border-color:#d9bd82}
+.arma-card:active{transform:scale(.99)}
+.arma-card.is-selected{border-color:#000;box-shadow:0 0 0 2px #000,0 12px 24px -14px rgba(0,0,0,.35)}
+.arma-card-media{position:relative;height:8.2rem;padding:.5rem;background:#fff;border-bottom:1px solid var(--g2);display:flex;align-items:center;justify-content:center}
+.arma-card-media img{width:100%;height:100%;object-fit:contain;display:block}
+.arma-check{position:absolute;top:.4rem;right:.4rem;width:25px;height:25px;border:2px solid #000;border-radius:50%;background:#fff;display:grid;place-items:center;font-size:12px;font-weight:800;color:transparent}
+.arma-card.is-selected .arma-check{background:#000;color:#ffe6b0}
+.save-badge{position:absolute;top:.4rem;left:.4rem;background:linear-gradient(180deg,#d94b4b,#a81f1f);color:#fff;font-size:.58rem;font-weight:800;padding:.16rem .45rem;border-radius:999px;letter-spacing:.02em;box-shadow:0 6px 14px -8px rgba(0,0,0,.6)}
+.arma-card-body{padding:.5rem .55rem .6rem;display:flex;flex-direction:column;gap:.15rem;flex:1}
+.arma-card-body h4{margin:0;font-family:'Cormorant Garamond',serif;font-size:1rem;line-height:1.1}
+.dupe-tag{display:inline-block;font-size:.58rem;font-weight:700;background:#fbf1d9;border:1px solid var(--g2);border-radius:4px;padding:1px 5px;width:fit-content;color:#6a532a;margin-top:1px}
+.arma-sizes-row{display:flex;gap:.3rem;margin-top:.3rem}
+.sz-pill{height:32px;min-width:3.4rem;padding:0 .6rem;border:1px solid var(--g3);border-radius:6px;background:#fff;color:#000;font-size:.68rem;font-weight:700;display:inline-grid;place-items:center}
+.sz-pill.is-on{background:#12100e;color:#ffe6b0;border-color:#12100e}
+.arma-price-row{display:flex;align-items:center;justify-content:space-between;margin-top:auto;padding-top:.35rem}
+.arma-price-row strong{font-family:'Cormorant Garamond',serif;font-size:1.15rem}
+.arma-plus{width:31px;height:31px;border-radius:50%;border:1px solid #a97f2b;background:linear-gradient(180deg,#f3d791,#c89939);color:#1a1207;font-size:1.1rem;font-weight:800;line-height:1;display:grid;place-items:center;flex-shrink:0}
+.arma-info{margin-top:.15rem;font-size:.64rem;text-decoration:underline;color:var(--g4);text-underline-offset:2px;text-align:left}
+
+.arma-summary{border:1px solid var(--g2);border-radius:14px;padding:.9rem;background:#fffdf8;display:none;flex-direction:column;gap:.45rem;box-shadow:0 12px 28px -18px rgba(90,60,20,.35)}
+.arma-thumbs{display:flex;flex-wrap:wrap;gap:.28rem;min-height:40px;align-items:center}
+.arma-thumb{width:38px;height:38px;border:1px solid var(--g2);border-radius:6px;padding:2px;background:#fff;object-fit:contain}
+.arma-row{display:flex;justify-content:space-between;font-size:.79rem}
+.arma-row.total{font-family:'Cormorant Garamond',serif;font-size:1.25rem;font-weight:700;border-top:1px solid var(--g2);padding-top:.4rem}
+.arma-hint{font-size:.69rem;color:var(--g4);margin:0}
+.arma-add{height:45px;border-radius:999px;background:linear-gradient(180deg,#1c1611,#0e0b09);color:#ffe8b8;font-size:.78rem;font-weight:700}
+.arma-add:disabled{opacity:.35;cursor:not-allowed}
+
+.arma-mobile-bar{position:fixed;left:.5rem;right:.5rem;bottom:calc(.5rem + var(--sb));z-index:45;background:linear-gradient(180deg,#1c1611,#0e0b09);color:#ffe8b8;border-radius:16px;padding:.6rem .85rem;display:flex;align-items:center;justify-content:space-between;gap:.7rem;box-shadow:0 18px 36px rgba(0,0,0,.5);transform:translateY(130%);transition:transform .28s var(--ease);border:1px solid rgba(241,210,138,.35)}
+.arma-mobile-bar.show{transform:translateY(0)}
+@media(min-width:1024px){.arma-mobile-bar{display:none!important}}
+.arma-mobile-bar .info{display:flex;flex-direction:column;line-height:1.15}
+.arma-mobile-bar .info small{font-size:.65rem;opacity:.85}
+.arma-mobile-bar .info strong{font-family:'Cormorant Garamond',serif;font-size:1.24rem}
+.arma-mobile-bar button{height:40px;padding:0 1rem;border-radius:999px;background:linear-gradient(180deg,#f3d791,#c89939);color:#1a1207;font-size:.74rem;font-weight:800}
+.arma-mobile-bar button:disabled{opacity:.4}
+
+/* Combos */
+.combos-grid{display:grid;gap:.85rem;margin-top:.85rem}
+@media(min-width:640px){.combos-grid{grid-template-columns:repeat(3,1fr)}}
+.combo-card{overflow:hidden;display:flex;flex-direction:column;border:1px solid var(--g2);border-radius:14px;background:#fffdf8;box-shadow:0 12px 28px -18px rgba(90,60,20,.35)}
+.combo-media{position:relative;height:8.8rem;padding:.45rem;background:#fff;border-bottom:1px solid var(--g2);overflow:hidden;z-index:1;flex-shrink:0}
+.combo-thumbs{display:grid;grid-template-columns:repeat(3,1fr);gap:.28rem;width:100%;height:100%;min-height:0;min-width:0}
+.combo-thumb{border:1px solid var(--g2);border-radius:6px;padding:2px;background:#fff;display:flex;align-items:center;justify-content:center;min-height:0;min-width:0;overflow:hidden}
+.combo-thumb img{max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain;display:block}
+.combo-badge{position:absolute;top:.45rem;left:.45rem;z-index:2;background:linear-gradient(180deg,#f3d791,#c89939);color:#1a1207;font-size:.6rem;font-weight:800;padding:.16rem .5rem;border-radius:999px}
+.combo-body{position:relative;z-index:2;padding:.85rem;display:flex;flex-direction:column;gap:.35rem;flex:1;background:#fffdf8}
+.combo-name{font-family:'Cormorant Garamond',serif;font-size:1.22rem;font-weight:700;margin:0}
+.combo-desc{font-size:.72rem;color:var(--g4);margin:0;line-height:1.35}
+.combo-price{font-family:'Cormorant Garamond',serif;font-size:1.4rem;font-weight:700}
+.combo-add{margin-top:auto;height:43px;border-radius:999px;background:linear-gradient(180deg,#1c1611,#0e0b09);color:#ffe8b8;font-size:.76rem;font-weight:700}
+
+/* Notas */
+.notas-box{margin-top:.85rem;padding:clamp(.85rem,3vw,1.3rem);border:1px solid var(--g2);border-radius:14px;background:#fffdf8;box-shadow:0 12px 28px -18px rgba(90,60,20,.3)}
+.notas-chips{display:flex;flex-wrap:wrap;gap:.38rem;margin-bottom:.85rem}
+.nota-chip{min-height:40px;padding:0 .85rem;border:1px solid var(--g3);border-radius:999px;font-size:.75rem;background:#fff;font-weight:700}
+.nota-chip[aria-pressed=true]{background:#12100e;color:#ffe6b0;border-color:#12100e}
+.notas-res{display:grid;grid-template-columns:repeat(2,1fr);gap:.65rem}
+@media(min-width:640px){.notas-res{grid-template-columns:repeat(3,1fr)}}
+.nota-card{border:1px solid var(--g2);border-radius:10px;padding:.65rem;background:#fff;display:flex;gap:.6rem;align-items:center}
+.nota-card img{width:50px;height:50px;object-fit:contain;background:#fff;flex-shrink:0}
+.nota-card h4{margin:0;font-family:'Cormorant Garamond',serif;font-size:.98rem;line-height:1.1}
+.nota-card small{display:block;color:#000;font-size:.6rem;font-weight:700;text-transform:uppercase}
+.nota-card .btn{margin-top:.25rem;height:30px;min-height:30px;font-size:.66rem;padding:0 .65rem}
+
+/* Comunidad */
+.community-banner{
+  border-radius:18px;padding:clamp(1.1rem,4vw,1.8rem);
+  background:
+    radial-gradient(500px 220px at 85% 10%, rgba(241,210,138,.35), transparent 60%),
+    linear-gradient(135deg,#12100d,#2c2013 55%,#12100d);
+  color:#f9e8c6;border:1px solid rgba(241,210,138,.4);
+  box-shadow:0 22px 44px -26px rgba(10,8,4,.8);
+  display:grid;gap:1rem;align-items:center;
+}
+@media(min-width:760px){.community-banner{grid-template-columns:1fr auto}}
+.community-banner .logo-row{display:flex;align-items:center;gap:.75rem;margin-bottom:.6rem}
+.community-banner .logo-row img{height:3rem;width:auto;background:#fff;border-radius:10px;padding:3px 6px}
+.community-banner h3{font-family:'Cormorant Garamond',serif;font-size:clamp(1.5rem,4vw,2.1rem);margin:0 0 .35rem;line-height:1.05;color:#ffe8b8}
+.community-banner p{margin:0;font-size:.82rem;line-height:1.5;color:#e2cda4;max-width:38rem}
+.community-banner .wa-join{
+  display:inline-flex;align-items:center;justify-content:center;gap:.5rem;
+  height:48px;padding:0 1.35rem;border-radius:999px;
+  background:linear-gradient(180deg,#f3d791,#c89939);color:#1a1207;
+  font-size:.8rem;font-weight:800;text-decoration:none;white-space:nowrap;
+  border:1px solid #a97f2b;box-shadow:0 10px 22px -12px rgba(200,155,60,.8);
+}
+.community-banner .wa-join:active{transform:scale(.98)}
+
+/* FAQ */
+.faq-list{display:flex;flex-direction:column;gap:.45rem;margin-top:.85rem}
+.faq-item{border:1px solid var(--g2);border-radius:10px;background:#fffdf8;padding:.75rem .95rem;box-shadow:0 8px 20px -16px rgba(90,60,20,.3)}
+.faq-item summary{font-weight:700;font-size:.84rem;cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:1rem;min-height:30px}
+.faq-item summary::-webkit-details-marker{display:none}
+.faq-item summary::after{content:"+";font-size:1.1rem;font-weight:700;color:#a97922}
+.faq-item[open] summary::after{content:"−"}
+.faq-item p{margin:.55rem 0 0;font-size:.79rem;line-height:1.52;color:var(--g4)}
+.faq-item a{color:#8a5f12;font-weight:700}
+
+/* Layers / modales */
+.layer{position:fixed;inset:0;z-index:50;padding:clamp(.5rem,3vw,1.1rem);background:rgba(12,9,6,.62);overflow-y:auto;opacity:0;transition:opacity .22s}
+.layer.flex{display:flex}
+.layer.is-open{opacity:1}
+.layer>.panel{margin:auto;transform:translateY(16px);transition:transform .3s var(--ease)}
+.layer.is-open>.panel{transform:none}
+.layer.drawer{padding:0;justify-content:flex-end}
+.layer.drawer>.panel{margin:0 0 0 auto;height:100%;transform:translateX(100%)}
+.layer.drawer.is-open>.panel{transform:none}
+.x{width:40px;height:40px;border:1px solid #000;border-radius:50%;display:grid;place-items:center;background:#fff;flex-shrink:0;font-weight:700}
+.qv{position:relative;width:min(52rem,100%);display:grid;overflow:hidden;max-height:calc(100vh - 1rem);max-height:calc(100dvh - 1rem);overflow-y:auto;background:#fffdf8;border-radius:14px;box-shadow:0 20px 50px rgba(0,0,0,.45);border:1px solid var(--g2)}
+@media(min-width:768px){.qv{grid-template-columns:1fr 1fr;overflow:hidden;max-height:none}}
+.qv .x{position:absolute;top:.7rem;right:.7rem;z-index:3}
+.qv-media{display:flex;flex-direction:column;background:#fff;border-bottom:1px solid var(--g2)}
+.qv-frame{height:14.5rem;padding:1.1rem;display:flex;align-items:center;justify-content:center;background:#fff}
+.qv-frame img{width:100%;height:100%;object-fit:contain}
+.qv-nav{display:flex;align-items:center;justify-content:center;gap:1rem;padding:0 0 .75rem;font-size:.73rem;color:var(--g4)}
+.qv-info{padding:1.1rem;display:flex;flex-direction:column;gap:.85rem}
+.qv-name{font-family:'Cormorant Garamond',serif;font-size:1.9rem;font-weight:700;margin:.15rem 0 0;line-height:1.05}
+.pyr{border-left:1px solid #000;padding-left:.8rem;display:flex;flex-direction:column;gap:.6rem}
+.tier>span{display:block;font-size:.65rem;color:var(--g4)}
+.tier div{display:flex;flex-wrap:wrap;gap:.25rem;margin-top:.16rem}
+.note{padding:.2rem .55rem;border:1px solid var(--g3);border-radius:999px;font-size:.7rem;background:#fff}
+.seg{display:grid;grid-template-columns:1fr 1fr;border:1px solid var(--g3);border-radius:999px;padding:3px;background:#fff}
+.seg button{min-height:44px;font-size:.73rem;font-weight:700;border-radius:999px}
+.seg button[aria-pressed=true]{background:#12100e;color:#ffe6b0}
+.seg button span{display:block;font-size:.63rem;font-weight:400;opacity:.82}
+.qv-buy{display:flex;align-items:center;justify-content:space-between;gap:1rem;border-top:1px solid var(--g2);padding-top:.8rem;margin-top:auto}
+.price{font-family:'Cormorant Garamond',serif;font-size:1.4rem;font-weight:700}
+.notes-toggle{align-self:flex-start;display:inline-flex;align-items:center;gap:.35rem;font-size:.73rem;font-weight:700;padding:0 .75rem;min-height:40px;border:1px solid #000;border-radius:999px;background:#fff}
+.notes-toggle.is-open{background:#12100e;color:#ffe6b0}
+.curtain{display:grid;grid-template-rows:0fr;opacity:0;transition:grid-template-rows .32s var(--ease),opacity .22s;overflow:hidden}
+.curtain.is-open{grid-template-rows:1fr;opacity:1}
+.curtain-inner{min-height:0;overflow:hidden}
+
+/* Carrito */
+.bag{width:min(26.5rem,100vw);display:flex;flex-direction:column;background:#fffdf8;border-left:1px solid #000;padding-bottom:var(--sb)}
+.bag-head{display:flex;align-items:center;justify-content:space-between;padding:1rem;border-bottom:1px solid var(--g2);padding-top:calc(1rem + var(--st))}
+.bag-head h2{font-family:'Cormorant Garamond',serif;font-size:1.45rem;margin:0}
+#bagItemsContainer{padding:.75rem .95rem;display:flex;flex-direction:column;gap:.55rem}
+.bag-row{display:grid;grid-template-columns:3.2rem 1fr auto;gap:.6rem;align-items:center;padding:.6rem;border:1px solid var(--g2);border-radius:8px;background:#fff}
+.thumb{width:3.2rem;height:3.2rem;border:1px solid var(--g2);border-radius:6px;padding:2px;background:#fff;display:flex;align-items:center;justify-content:center}
+.thumb img{width:100%;height:100%;object-fit:contain}
+.bag-name{font-weight:700;font-size:.77rem;margin:.08rem 0}
+.bag-meta{font-size:.66rem;color:var(--g4);margin:0;line-height:1.3}
+.bag-ctl{display:flex;flex-direction:column;align-items:flex-end;gap:.2rem}
+.step{display:flex;align-items:center;border:1px solid var(--g3);border-radius:999px}
+.step button{width:33px;height:33px;font-size:1rem}
+.qty{min-width:1rem;text-align:center;font-size:.75rem;font-weight:700}
+.line{font-weight:700;font-size:.75rem;margin:0}
+.bag-foot{padding:.95rem;border-top:1px solid var(--g2);background:linear-gradient(180deg,#fbf3e4,#f5ead6);display:flex;flex-direction:column;gap:.55rem}
+.total{display:flex;align-items:baseline;justify-content:space-between}
+#bagSubtotalText{font-family:'Cormorant Garamond',serif;font-size:1.7rem;font-weight:700}
+.bag-note{margin:0;text-align:center;font-size:.67rem;color:var(--g4);line-height:1.4}
+.wa-btn{height:44px;border:1px solid #000;border-radius:999px;background:linear-gradient(180deg,#1c1611,#0e0b09);color:#ffe8b8;font-size:.77rem;font-weight:700;transition:transform .15s}
+.wa-btn:active{transform:scale(.98)}
+.wa-btn:disabled{opacity:.35;cursor:not-allowed}
+
+.toast{position:fixed;left:50%;bottom:calc(5.2rem + var(--sb));z-index:60;display:flex;align-items:center;gap:.65rem;padding:.65rem .95rem;border-radius:999px;background:#12100e;color:#ffe8b8;font-size:.73rem;max-width:calc(100vw - 1.5rem);transform:translate(-50%,18px);opacity:0;pointer-events:none;transition:opacity .22s,transform .3s var(--ease);border:1px solid rgba(241,210,138,.4)}
+.toast.show{opacity:1;transform:translate(-50%,0);pointer-events:auto}
+.toast button{color:#ffe8b8;text-decoration:underline;font-weight:700}
+.foot{border-top:1px solid var(--g2);background:linear-gradient(180deg,#17130f,#0f0c0a);padding:1.8rem 0 calc(1.8rem + var(--sb));text-align:center;font-size:.73rem;color:#c9b489}
+.foot a{color:#ffe6b0;font-weight:700}
+.foot .foot-logo{height:3rem;width:auto;background:#fff;border-radius:10px;padding:3px 7px;margin-bottom:.5rem}
+
+.bag-scroll{flex:1;min-height:0;overflow-y:auto;-webkit-overflow-scrolling:touch;overscroll-behavior:contain}
+#bagGoDelivery{display:block;flex:0 0 auto;position:relative;z-index:5;width:calc(100% - 1.5rem);margin:.45rem .75rem .6rem;min-height:46px;border:1px solid #111;border-radius:999px;background:#111;color:#ffe8b8;font-size:.68rem;font-weight:700;letter-spacing:.09em;box-shadow:0 8px 24px rgba(0,0,0,.14)}
+#bagGoDelivery:active{transform:scale(.985)}
+#bagGoDelivery[hidden]{display:none}
+.entrega{padding:.4rem .95rem 1rem;display:flex;flex-direction:column;gap:.6rem;border-top:1px solid var(--g2)}
+.entrega[hidden]{display:none}
+.ent-pane{display:flex;flex-direction:column;gap:.5rem}
+.ent-lab{font-size:.7rem;font-weight:700;margin:0}
+.ent-note{font-size:.67rem;color:var(--g4);margin:0;line-height:1.4}
+.fld{display:flex;flex-direction:column;gap:.2rem;font-size:.7rem;font-weight:700}
+.fld input,.fld select{height:44px;padding:0 .8rem;border:1px solid var(--g3);border-radius:10px;background:#fff;outline:none;font-weight:400;-webkit-appearance:none;appearance:none;color:var(--ink)}
+.fld input:focus,.fld select:focus{border-color:#000}
+.fld select:disabled{opacity:.55;background:#f5f5f4}
+.ent-puntos{display:flex;flex-direction:column;gap:.4rem;border-radius:10px;padding:2px}
+.ent-puntos button{min-height:44px;padding:.5rem .8rem;border:1px solid var(--g3);border-radius:10px;text-align:left;font-size:.76rem;font-weight:700;background:#fff}
+.ent-puntos button[aria-pressed=true]{background:#12100e;color:#ffe6b0;border-color:#12100e}
+.ent-inv{border-color:#c62828!important;box-shadow:0 0 0 1px #c62828!important}
+
+.delivery-heading{display:flex;flex-direction:column;gap:.2rem;margin-bottom:.1rem}
+.delivery-heading p{margin:0;color:var(--g4);font-size:.76rem}
+.delivery-choice{display:grid;grid-template-columns:1fr 1fr;gap:.55rem}
+.delivery-choice button{min-height:98px;border:1px solid var(--g2);border-radius:14px;background:#fff;color:var(--ink);display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:.3rem;padding:.8rem;text-align:left;transition:background .3s var(--ease),color .3s var(--ease),border-color .3s var(--ease)}
+.delivery-choice button[aria-pressed=true]{background:#12100e;color:#ffe6b0;border-color:#12100e}
+.delivery-choice strong{font-size:.72rem;letter-spacing:.09em}
+.delivery-choice small{font-size:.64rem;color:inherit;opacity:.68}
+.choice-icon{font-family:Georgia,serif;font-size:1.25rem;line-height:1}
+.delivery-actions{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-top:.35rem}
+.delivery-next,.delivery-back,.delivery-edit{height:44px;border-radius:999px;padding:0 1.15rem;font-size:.66rem;font-weight:700;letter-spacing:.08em}
+.delivery-next{background:#12100e;color:#ffe6b0;border:1px solid #12100e;flex:1}
+.delivery-back,.delivery-edit{background:#fff;color:#111;border:1px solid var(--g2)}
+.agency-help{font-size:.65rem;color:var(--g4);line-height:1.45;margin:0}
+.delivery-review{padding:.9rem;border:1px solid var(--g2);border-radius:14px;background:#fff}
+.delivery-review h3{font-family:'Cormorant Garamond',Georgia,serif;font-size:1.45rem;line-height:1.05;font-weight:600;margin:0 0 .25rem}
+.delivery-review p{font-size:.72rem;line-height:1.55;margin:.35rem 0;color:#333}
+.review-mark{width:28px;height:28px;border-radius:50%;background:#111;color:#ffe6b0;display:grid;place-items:center;margin-bottom:.5rem;font-size:.85rem}
+
+@media(hover:hover) and (pointer:fine){
+  .btn-solid:hover{background:#fffaf0;color:#000}
+  .btn-ghost:hover{background:#12100e;color:#ffe6b0}
+  .cart-btn:hover{filter:brightness(1.06)}
+  .sz-pill:not(.is-on):hover,.nota-chip:hover,.tab-btn:not([aria-selected="true"]):hover{border-color:#000}
+  .wa-btn:not(:disabled):hover{filter:brightness(1.1)}
+  .promo-card button:hover{filter:brightness(1.05)}
+}
+@media(prefers-reduced-motion:reduce){#splash{display:none!important}*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body id="top">
+
+<!-- Barra rotativa de promos -->
+<div class="promo-rotator" aria-live="polite">
+  <div class="promo-track" id="promoTrack">
+    <span class="promo-slide is-on">🔥 <b>Hawas Ice 10 ml por S/ 30</b> (antes S/ 32) · ahorra S/ 2</span>
+    <span class="promo-slide">✨ <b>Combos desde S/ 36</b> · listos para llevar</span>
+    <span class="promo-slide">💎 <b>Al Haramain</b> Amber Oud Gold &amp; Aqua Dubai · 5 ml S/ 20 · 10 ml S/ 38</span>
+    <span class="promo-slide">🚚 Envío por <b>Shalom</b> a todo el Perú · costo por coordinar</span>
+  </div>
+</div>
+
+<div id="splash" aria-hidden="true">
+  <div class="splash-inner">
+    <div class="splash-brand">JHOAN</div>
+    <div class="splash-line"></div>
+    <div class="splash-sub">PERFUMERÍA</div>
+  </div>
+</div>
+
+<header class="hdr">
+  <div class="wrap hdr-in">
+    <a href="#top" data-scroll="top" class="logo-wrap" aria-label="Jhoan Perfumería - inicio">
+      <img src="logo.png" alt="Jhoan Perfumería" class="logo-img" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"/>
+      <span class="logo-fallback" style="display:none">J</span>
+      <span class="logo">JHOAN<small>PERFUMERÍA</small></span>
+    </a>
+    <div class="hdr-actions">
+      <a class="free-pill" href="https://whatsapp.com/channel/0029VbDLbuP5kg72l6D0oo0e" target="_blank" rel="noopener">★ Comunidad FREE</a>
+      <button id="openBagHeader" type="button" class="cart-btn" aria-label="Abrir carrito">
+        <svg width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z"/></svg>
+        <span id="bagBadgeCount" class="badge">0</span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- Portada corta -->
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="hero-badge">✦ DECANTS ORIGINALES &amp; DUPES DE ALTA PERFUMERÍA</span>
+      <h1 class="h1">Perfumes originales, <em>precios que sí puedes pagar</em></h1>
+      <p class="lede">Elige tus decants en <b>5 ml</b> o <b>10 ml</b> y agrégalos al carrito. Envíos por Shalom a todo el Perú (costo por coordinar) o contraentrega.</p>
+      <div class="cta">
+        <button type="button" data-go-tab="perfumes" class="btn btn-solid">Arma tu combo</button>
+        <button type="button" data-go-tab="combos" class="btn btn-gold">Ver combos listos</button>
+      </div>
+      <div class="stats">
+        <div><strong id="statCount">39</strong><span>fragancias</span></div>
+        <div><strong>5 y 10 ml</strong><span>presentaciones</span></div>
+        <div><strong>S/ 10</strong><span>desde (5 ml)</span></div>
+      </div>
+    </div>
+    <div class="hero-art">
+      <img src="logo.png" alt="Jhoan Perfumería" onerror="this.style.display='none'"/>
+      <p class="art-cap">Fragancias selladas, listas para disfrutar ✦</p>
+    </div>
+  </div>
+</section>
+
+<!-- 3 tarjetas de ofertas -->
+<section class="seccion seccion-alt" id="promos">
+  <div class="wrap">
+    <p class="brand">Aprovecha</p>
+    <h2 class="h2">Ofertas de la semana</h2>
+    <div class="promo-grid">
+      <article class="promo-card">
+        <span class="tag" style="background:#f1d28a;color:#1c1408;border-radius:999px;padding:.12rem .5rem;font-size:.58rem;font-weight:800">AHORRA EN 10 ML</span>
+        <h3>Hawas Ice 10 ml</h3>
+        <p>Llévate el decant de 10 ml por S/ 30 en vez de S/ 32. Aplican los demás decants de S/ 16 con la misma regla.</p>
+        <div class="promo-price">S/ 30 <s>S/ 32</s></div>
+        <div style="margin-top:.75rem"><button type="button" data-promo="save10">Ver con ahorro</button></div>
+      </article>
+      <article class="promo-card">
+        <span class="tag" style="background:#f1d28a;color:#1c1408;border-radius:999px;padding:.12rem .5rem;font-size:.58rem;font-weight:800">COMBOS</span>
+        <h3>Combos desde S/ 36</h3>
+        <p>Combos listos de hombre y mujer: frescos, dulces, nocturnos y mixtos. Ideales para probar antes del frasco completo.</p>
+        <div class="promo-price">Desde S/ 36</div>
+        <div style="margin-top:.75rem"><button type="button" data-promo="combos">Ver combos</button></div>
+      </article>
+      <article class="promo-card">
+        <span class="tag" style="background:#f1d28a;color:#1c1408;border-radius:999px;padding:.12rem .5rem;font-size:.58rem;font-weight:800">NUEVO</span>
+        <h3>Al Haramain Amber Oud</h3>
+        <p>Amber Oud Gold y Amber Oud Aqua Dubai ya disponibles en 5 ml (S/ 20) y 10 ml (S/ 38).</p>
+        <div class="promo-price">S/ 20 <s style="font-size:.72rem">5 ml</s></div>
+        <div style="margin-top:.75rem"><button type="button" data-promo="haramain">Ver fragancias</button></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- Navegación por pestañas (Opción 2) -->
+<nav class="tabs-wrap" aria-label="Secciones de la tienda">
+  <div class="wrap tabs-nav" role="tablist">
+    <button type="button" class="tab-btn" role="tab" data-tab="perfumes" aria-selected="true">Arma tu combo <span class="tab-count" id="tabPerfumesCount">39</span></button>
+    <button type="button" class="tab-btn" role="tab" data-tab="combos" aria-selected="false">Combos listos <span class="tab-count" id="tabCombosCount">6</span></button>
+    <button type="button" class="tab-btn" role="tab" data-tab="notas" aria-selected="false">Notas olfativas</button>
+    <button type="button" class="tab-btn" role="tab" data-tab="guia" aria-selected="false">Guía, Video y FAQ</button>
+  </div>
+</nav>
+
+<main id="tabsContainer">
+  <!-- TAB 1: Arma tu combo (Catálogo principal) -->
+  <section class="tab-panel is-active seccion" id="panel-perfumes" role="tabpanel">
+    <div class="wrap">
+      <p class="brand">Arma tu combo · 5 ml y 10 ml</p>
+      <h2 class="h2">Elige tus decants</h2>
+      <p style="font-size:.85rem;color:var(--g4);margin:.35rem 0 0">Elige <b>5 ml</b> o <b>10 ml</b> en cada tarjeta. Toca la tarjeta para seleccionar o usa “+” para agregar directo (máximo <b>6 decants</b> en total por pedido). 🌸 = femenino / unisex.</p>
+      <div class="arma-top">
+        <div class="arma-controls">
+          <input id="armaSearch" class="arma-search" type="search" placeholder="Buscar perfume, marca o dupe…" autocomplete="off"/>
+          <select id="armaBrand" class="arma-select" aria-label="Filtrar por marca">
+            <option value="all">Todas las marcas</option>
+          </select>
+        </div>
+        <div class="arma-filters" id="armaFilters" role="group" aria-label="Filtrar fragancias">
+          <button type="button" class="flt-chip" data-flt="all" aria-pressed="true">Todos</button>
+          <button type="button" class="flt-chip" data-flt="hombre" aria-pressed="false">Hombre</button>
+          <button type="button" class="flt-chip" data-flt="mujer" aria-pressed="false">Mujer 🌸</button>
+          <button type="button" class="flt-chip" data-flt="dupe" aria-pressed="false">Dupes</button>
+          <button type="button" class="flt-chip" data-flt="bajo" aria-pressed="false">S/ 10 – S/ 13</button>
+          <button type="button" class="flt-chip" data-flt="alto" aria-pressed="false">S/ 14 – S/ 20</button>
+          <button type="button" class="flt-chip" data-flt="ahorro" aria-pressed="false">Ahorra en 10 ml</button>
+        </div>
+        <div class="arma-count-bar">
+          <span id="armaShownCount">Mostrando fragancias</span>
+          <button type="button" class="arma-reset hidden" id="armaResetBtn">Limpiar filtros</button>
+        </div>
+      </div>
+      <div class="arma-layout">
+        <div class="arma-grid" id="armaGrid"></div>
+        <aside class="arma-summary" aria-live="polite">
+          <div class="arma-thumbs" id="armaThumbs"></div>
+          <div class="arma-row"><span>Seleccionados</span><span id="armaNum">0/6</span></div>
+          <div class="arma-row"><span>Presentación</span><span id="armaSizeLabel">5 ml / 10 ml</span></div>
+          <div class="arma-row total"><span>Total</span><span id="armaTotal">S/ 0.00</span></div>
+          <p class="arma-hint" id="armaHint">Toca las tarjetas para elegir tus decants.</p>
+          <button type="button" class="arma-add" id="armaAddBtn" disabled>Agregar al carrito</button>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- TAB 2: Combos listos -->
+  <section class="tab-panel seccion seccion-alt" id="panel-combos" role="tabpanel">
+    <div class="wrap">
+      <p class="brand">Combos listos</p>
+      <h2 class="h2">Combos listos para ti</h2>
+      <p style="font-size:.85rem;color:var(--g4);margin:.35rem 0 0">Cada combo incluye <b>3 decants de 5 ml</b> (cuenta como 3 de los 6 decants máximos por pedido).</p>
+      <div class="arma-filters hidden" id="comboFilters" style="margin-top:.85rem"></div>
+      <div class="combos-grid" id="combosGrid"></div>
+    </div>
+  </section>
+
+  <!-- TAB 3: Notas olfativas -->
+  <section class="tab-panel seccion" id="panel-notas" role="tabpanel">
+    <div class="wrap">
+      <p class="brand">Descubre tu aroma</p>
+      <h2 class="h2">¿Qué nota te llama hoy?</h2>
+      <p style="font-size:.85rem;color:var(--g4);margin:.35rem 0 0">Toca una nota olfativa y te mostramos qué perfumes de Jhoan Perfumería la contienen.</p>
+      <div class="notas-box">
+        <div class="notas-chips" id="notasChips"></div>
+        <div class="notas-res" id="notasRes"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TAB 4: Guía, Video y FAQ -->
+  <div class="tab-panel" id="panel-guia" role="tabpanel">
+    <section class="seccion seccion-alt" id="como-comprar">
+      <div class="wrap">
+        <p class="brand">Cómo comprar</p>
+        <h2 class="h2">En 3 pasos</h2>
+        <div class="pasos-grid">
+          <article class="paso"><div class="paso-num">1</div><h3>Elige tu perfume</h3><p>Elige 5 ml o 10 ml en cada tarjeta. Tócala o usa “+” para agregar directo.</p></article>
+          <article class="paso"><div class="paso-num">2</div><h3>Agrega al carrito</h3><p>Lleva decants sueltos o elige uno de nuestros combos listos (máximo 6 decants por pedido).</p></article>
+          <article class="paso"><div class="paso-num">3</div><h3>Envíanos tu pedido</h3><p>Elige Shalom o contraentrega y envíanos tu pedido por WhatsApp: te confirmamos stock y pago.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="seccion" id="proceso">
+      <div class="wrap proceso-grid">
+        <div class="proceso-media">
+          <video id="procesoVideo" src="proceso.mp4" controls playsinline preload="metadata">
+            Tu navegador no soporta la reproducción de video.
+          </video>
+          <div id="videoFallback" class="video-fallback hidden">
+            <strong>Video pendiente de subir</strong>
+            <span>Sube tu archivo como <code>proceso.mp4</code> en la misma carpeta de tu página para que se reproduzca aquí.</span>
+          </div>
+        </div>
+        <div class="proceso-txt">
+          <p class="brand">Cómo armamos tu pedido</p>
+          <h2>Cada decant pasa por nuestras manos antes de llegar a las tuyas</h2>
+          <p>En Jhoan Perfumería no armamos pedidos en serie. Seleccionamos cada fragancia, verificamos que esté en óptimas condiciones y la preparamos con el cuidado que se merece.</p>
+          <p>Trabajamos con perfumes originales y dupes de alta calidad, sellados y listos para disfrutar. Incluye caja y embalaje.</p>
+          <p>Envíos por Shalom a todo el Perú. El costo se coordina según tu destino.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="seccion seccion-alt" id="faq">
+      <div class="wrap">
+        <p class="brand">Preguntas frecuentes</p>
+        <h2 class="h2">Lo que siempre nos preguntan</h2>
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary>¿Los perfumes son originales?</summary>
+            <p>Los perfumes de marca son 100% originales fraccionados en decants sellados. También ofrecemos dupes de alta calidad (indicados en cada tarjeta) a precios accesibles.</p>
+          </details>
+          <details class="faq-item">
+            <summary>¿Cómo es el envío y cuánto cuesta?</summary>
+            <p>Enviamos a todo el Perú por <b>Shalom</b>. El costo de envío se coordina directamente con nosotros, según tu destino. Escríbenos por WhatsApp para confirmar el precio y los detalles de entrega.</p>
+          </details>
+          <details class="faq-item">
+            <summary>¿Qué es la contraentrega?</summary>
+            <p>Pagas al recibir tu pedido en un punto acordado: <b>Plaza Vea de Ventanilla</b> o <b>Tottus de Puente Piedra</b>. Eliges el punto al armar tu pedido.</p>
+          </details>
+          <details class="faq-item">
+            <summary>¿Qué diferencia hay entre 5 ml y 10 ml?</summary>
+            <p>El de 10 ml cuesta el doble del precio de 5 ml. En los decants de S/ 16, el precio de 10 ml se redondea a S/ 30. En Al Haramain Amber Oud, 5 ml S/ 20 y 10 ml S/ 38.</p>
+          </details>
+          <details class="faq-item">
+            <summary>¿Cómo se realiza el pago?</summary>
+            <p>Al armar tu pedido te enviamos los datos por WhatsApp (Yape, Plin o transferencia). Te confirmamos stock antes de pagar.</p>
+          </details>
+          <details class="faq-item">
+            <summary>¿Cuánto dura un decant?</summary>
+            <p>Un decant de 5 ml rinde entre 50 y 70 atomizaciones aproximadamente, ideal para probarlo en distintas ocasiones antes de comprar el frasco completo.</p>
+          </details>
+          <details class="faq-item">
+            <summary>¿Tienen comunidad de ofertas?</summary>
+            <p>Sí, entra a nuestra comunidad FREE en WhatsApp para ofertas, preventas y novedades: <a href="https://whatsapp.com/channel/0029VbDLbuP5kg72l6D0oo0e" target="_blank" rel="noopener">Unirme a Comunidad FREE</a>.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </div>
+</main>
+
+<!-- Banner Comunidad FREE (siempre visible antes del footer) -->
+<section class="seccion" id="comunidad">
+  <div class="wrap">
+    <div class="community-banner">
+      <div>
+        <div class="logo-row">
+          <img src="logo.png" alt="Jhoan Perfumería" onerror="this.style.display='none'"/>
+          <span class="brand" style="color:#f1d28a">COMUNIDAD FREE</span>
+        </div>
+        <h3>Únete a la Comunidad FREE de Jhoan Perfumería</h3>
+        <p>Ofertas, preventas y novedades antes que nadie. Entra gratis al canal de WhatsApp y entérate de los nuevos decants y promociones flash.</p>
+      </div>
+      <a class="wa-join" href="https://whatsapp.com/channel/0029VbDLbuP5kg72l6D0oo0e" target="_blank" rel="noopener">
+        ★ Unirme a la Comunidad FREE
+      </a>
+    </div>
+  </div>
+</section>
+
+<footer class="foot">
+  <div class="wrap">
+    <img src="logo.png" alt="Jhoan Perfumería" class="foot-logo" onerror="this.style.display='none'"/>
+    <p class="serif" style="margin:0;font-size:1.15rem;font-weight:700;letter-spacing:.2em;color:#ffe6b0">JHOAN PERFUMERÍA</p>
+    <p style="margin:.3rem 0 0">Decants de 5 y 10 ml · Envío por Shalom · costo por coordinar · Contraentrega · <a href="https://whatsapp.com/channel/0029VbDLbuP5kg72l6D0oo0e" target="_blank" rel="noopener">Comunidad FREE</a></p>
+  </div>
+</footer>
+
+<div class="arma-mobile-bar" id="armaBar">
+  <div class="info">
+    <small id="armaBarCount">0 decants</small>
+    <strong id="armaBarTotal">S/ 0.00</strong>
+  </div>
+  <button type="button" id="armaBarAdd" disabled>Agregar al carrito</button>
+</div>
+
+<!-- Quick View -->
+<div id="quickViewModal" class="layer hidden" role="dialog" aria-modal="true">
+  <div class="qv panel">
+    <button id="closeQuickViewBtn" type="button" class="x" aria-label="Cerrar">✕</button>
+    <div class="qv-media">
+      <div id="qvImageFrame" class="qv-frame"></div>
+      <div class="qv-nav"><span id="qvCounter"></span></div>
+    </div>
+    <div class="qv-info">
+      <div><span id="qvBrand" class="brand"></span><h3 id="qvName" class="qv-name"></h3><div id="qvDupe" class="dupe-tag hidden"></div></div>
+      <div>
+        <button id="qvNotesToggleBtn" type="button" class="notes-toggle" aria-expanded="false">Notas ▾</button>
+        <div id="qvNotesCurtain" class="curtain" style="margin-top:.45rem">
+          <div class="curtain-inner">
+            <div class="pyr">
+              <div class="tier"><span>Salida</span><div id="qvTopNotes"></div></div>
+              <div class="tier"><span>Corazón</span><div id="qvHeartNotes"></div></div>
+              <div class="tier"><span>Fondo</span><div id="qvBaseNotes"></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <p style="font-size:.73rem;font-weight:700;margin:0 0 .3rem">Presentación</p>
+        <div id="qvSizesContainer" class="seg"></div>
+      </div>
+      <div class="qv-buy">
+        <div><small style="display:block;font-size:.65rem;color:var(--g4)">Precio unitario</small><span id="qvPriceDisplay" class="price">S/ 0.00</span><small id="qvSaveNote" style="display:block;font-size:.65rem;color:var(--g4)"></small></div>
+        <button id="qvAddBagBtn" type="button" class="btn btn-solid">Agregar</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Carrito -->
+<aside id="bagDrawer" class="layer drawer hidden" aria-label="Carrito">
+  <div class="bag panel">
+    <div class="bag-head">
+      <div><h2>Carrito</h2><p id="bagSummaryText" style="margin:.2rem 0 0;font-size:.7rem;color:var(--g4)">Tu selección</p></div>
+      <button id="closeBagBtn" type="button" class="x" aria-label="Cerrar">✕</button>
+    </div>
+    <div class="bag-scroll" id="bagScroll">
+      <div id="bagItemsContainer"></div>
+      <section class="entrega" id="entregaBox" hidden>
+        <div class="delivery-heading"><span class="brand">MÉTODO DE ENTREGA</span><p>Elige cómo quieres recibir tu pedido.</p></div>
+        <div class="delivery-choice" id="entModos" role="group" aria-label="Método de entrega">
+          <button type="button" data-ent="shalom" aria-pressed="false"><span class="choice-icon">↗</span><strong>SHALOM</strong><small>Envíos a todo el Perú</small></button>
+          <button type="button" data-ent="contra" aria-pressed="false"><span class="choice-icon">⌖</span><strong>CONTRAENTREGA</strong><small>Recoge en un punto</small></button>
+        </div>
+        <div id="entShalom" class="ent-pane hidden">
+          <p class="ent-note">Envío terrestre. Tus datos se incluirán en el mensaje de WhatsApp y no se guardarán en la web.</p>
+          <div id="entShalomF" class="ent-pane"></div>
+          <div class="delivery-actions" id="shalomActions"></div>
+          <div class="delivery-review hidden" id="shalomReview"></div>
+        </div>
+        <div id="entContra" class="ent-pane hidden">
+          <p class="ent-note">Elige tu punto de encuentro y completa los datos de contacto.</p>
+          <div id="entContraF" class="ent-pane"></div>
+          <div class="delivery-actions" id="contraActions"></div>
+          <div class="delivery-review hidden" id="contraReview"></div>
+        </div>
+      </section>
+    </div>
+    <button type="button" id="bagGoDelivery" aria-label="Ir a elegir método de entrega">↓ &nbsp; ELEGIR MÉTODO DE ENTREGA</button>
+    <div class="bag-foot">
+      <div class="arma-row"><span>Decants en pedido</span><span id="bagDecantsCountText">0/6</span></div>
+      <div class="arma-row"><span>Subtotal decants</span><span id="bagDecantsSubText">S/ 0.00</span></div>
+      <div class="arma-row"><span id="bagShipLabel">Entrega</span><span id="bagShippingText">S/ 0.00</span></div>
+      <div class="total"><span>Total a pagar</span><span id="bagSubtotalText">S/ 0.00</span></div>
+      <p class="bag-note" id="bagNote"></p>
+      <button type="button" class="wa-btn" id="waSendBtn" disabled>Pedir por WhatsApp</button>
+      <a id="waFallback" class="link hidden" href="#" target="_blank" rel="noopener noreferrer" style="align-self:center">¿No se abrió WhatsApp? Toca aquí</a>
+      <button id="emptyBagBtn" type="button" class="link" style="align-self:center">Vaciar carrito</button>
+    </div>
+  </div>
+</aside>
+
+<div id="statusToast" class="toast" role="status">
+  <span id="statusToastText"></span>
+  <button id="toastBagBtn" type="button" hidden>Abrir</button>
+</div>
+
+<script>
+const WHATSAPP_PHONE = '51936333784';
+const SIZES = ['5ml','10ml'];
+const MAX_ORDER_DECANTS = 6;
+const PUNTOS_CONTRA = ['Plaza Vea de Ventanilla','Tottus de Puente Piedra'];
+const STORAGE_KEY = 'jhoan_decants_bag_v13';
+const AGENCIAS_URL = 'https://decantsp3ru.github.io/Jhoan/agencias_shalom_limpio.json';
+
+function esc(s){
+  return String(s??'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&#39;');
+}
+
+// 10 ml = doble del 5 ml. Excepciones:
+// - 5 ml S/ 16 => 10 ml S/ 30
+// - Al Haramain Amber Oud => 10 ml S/ 38
+function precio10ml(p5, id){
+  if(id === 38 || id === 39) return 38;
+  return p5 === 16 ? 30 : p5 * 2;
+}
+function mkP(p5, id){ return { '5ml': p5, '10ml': precio10ml(p5, id) }; }
+
+function bottleSVG(c1, c2, brand, name){
+  const shortName = String(name).length > 18 ? String(name).slice(0,17)+'…' : name;
+  const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0" stop-color="${c1}"/><stop offset="1" stop-color="${c2}"/></linearGradient></defs>
+  <rect width="300" height="400" fill="#ffffff"/>
+  <rect x="104" y="42" width="92" height="40" rx="10" fill="#111"/>
+  <rect x="116" y="24" width="68" height="22" rx="8" fill="#222"/>
+  <rect x="68" y="88" width="164" height="240" rx="26" fill="url(#g)"/>
+  <rect x="80" y="108" width="140" height="200" rx="16" fill="rgba(255,255,255,.15)"/>
+  <text x="150" y="196" text-anchor="middle" font-family="Georgia,serif" font-size="18" fill="#ffffff" font-weight="bold">${esc(brand)}</text>
+  <text x="150" y="222" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#ffffff">${esc(shortName)}</text>
+  </svg>`;
+  return 'data:image/svg+xml;charset=UTF-8,' + encodeURIComponent(svg);
+}
+
+const FOTO_URLS = {
+  1: 'https://media.falabella.com/falabellaPE/151929047_04/w=1200,h=1200,fit=pad',
+  2: 'https://oechsle.vteximg.com.br/arquivos/ids/24727533-1000-1000/imageUrl_1.jpg?v=639095436334030000',
+  3: 'https://oechsle.vteximg.com.br/arquivos/ids/20396405-1000-1000/imageUrl_1.jpg?v=638734221263830000',
+  4: 'https://media.falabella.com/falabellaPE/149217357_02/w=1200,h=1200,fit=pad',
+  7: 'https://media.falabella.com/falabellaPE/151929073_01/w=1200,h=1200,fit=pad',
+  21: 'https://media.falabella.com/falabellaPE/20956260_1/w=1200,h=1200,fit=pad',
+  8: 'https://media.falabella.com/falabellaPE/20956258_1/w=1200,h=1200,fit=pad',
+  22: 'https://media.falabella.com/falabellaPE/21295461_1/w=1200,h=1200,fit=pad',
+  23: 'https://media.falabella.com/falabellaPE/20956251_1/w=1200,h=1200,fit=pad',
+  9: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTuIu2nFct2IdRZbb2U1elrx6Y2hje5Tb9fzNO4jMAlaJWtDImzcXLXS_Kv&s=10',
+  24: 'https://media.falabella.com/falabellaPE/20956254_1/w=1004,h=1500,fit=pad',
+  25: 'https://d22fxaf9t8d39k.cloudfront.net/246e761c482f9181a41854a6fb4ace8e3bf631be382f4083cbf29c13419cfcf338580.png',
+  10: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzdpXpdpq6iVhFk074y9pMqgP_mgauIizVNlvk1k49qNXmKTABeQShEpM&s=10',
+  11: 'https://milanperfumes.cl/cdn/shop/files/D_R.jpg?v=1777138825&width=600',
+  12: 'https://mercury.vtexassets.com/arquivos/ids/23880390/image-dab6ed32c7ab4962a940e78530673581.jpg?v=639243926473430000',
+  13: 'https://www.beautyandperfumeintl.com/cdn/shop/files/Le-Falcone-Majestic-Kurt-eau-de-parfum-100ml.webp?v=1724075679',
+  26: 'https://marabika.lt/14591-large_default/lattafa-yara-moi-arabic-perfume-100ml.jpg',
+  27: 'https://marabika.lt/14573-large_default/yara-tous-lattafa-100ml.jpg',
+  28: 'https://marabika.lt/11781-large_default/yara-candy-lattafa-100ml.jpg',
+  29: 'https://marabika.lt/14210-large_default/LATTAFA-yara-100ml.jpg',
+  14: 'https://i.ebayimg.com/images/g/eyUAAeSwKnZpA8Ec/s-l400.png',
+  15: 'https://orientalaromas.com/cdn/shop/files/vurv-10364524265782-normalizada.png?v=1789757216',
+  16: 'https://i.ebayimg.com/images/g/KZIAAOSwPg9oB8s~/s-l400.png',
+  17: 'https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSguTztoM1p3zAtkFugDL1IGj5KZKnl1W-jgEpt1Lm1TCbYMqQJ',
+  18: 'https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTDeUCOa2nJ6EOyNI1iIbpsnZDKwoyq-7ZRan2MiZhsyx9wLIKD',
+  19: 'https://zaoud.it/cdn/shop/files/Lattafa-Qaed-Al-Fursan-Untamed-perfume-bottle-against-white-background.jpg?v=1746822163',
+  20: 'https://zaoud.it/cdn/shop/files/maison-alhambra-Tonic-Ice-perfume-bottle-against-white-background.jpg?v=1783520362',
+  5: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRqRw-Mww2qXU8JpIbwIc3VejNV-BzCKTH_z-3SLSEGubPLzWH6',
+  6: 'https://zaoud.it/cdn/shop/files/armaf-club-de-nuit-sillage-perfume-bottle-against-white-background.jpg?v=1787486777',
+  30: 'https://cdn.salla.sa/lGDEen/98b604b4-4639-4b79-90be-1f3030363c9e-1000x1000-MUucHhAFAxFsEco50YIM2Z309JBIF7Xg7FinLJJD.jpg',
+  31: 'https://justmylookadmin.myshopify.com/cdn/shop/files/RAHA0007.png',
+  32: 'https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSHgYD1b3bpWZsLW2ibJytWUgiBV2mrPB67tYHVpByszqjfPYCwQ7nhwMy6sCw',
+  33: 'https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQHRO_3fK5e1OzYpG1hFiKEES9ug71diiOpvJKDrlPJZYht-mep',
+  34: 'https://zaoud.it/cdn/shop/files/Hawas-for-him-perfume-bottle-against-white-background.jpg?v=1739041517',
+  35: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQsJ2eUFvr8gLY84JxJSpIDA8zJUto28cLy8jbMs4u5Jpy6MxM3C2NU-Jyx5mM',
+  36: 'https://zaoud.it/cdn/shop/files/Veneno-Black-perfume-bottle-against-white-background.jpg?v=1743623347',
+  37: 'https://marabika.lt/14275-large_default/veneno-bianco-french-avenue-fragrance-world-100ml.jpg',
+  38: 'https://media.falabella.com/falabellaPE/139680779_01/w=1200,h=1200,fit=pad',
+  39: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRb5dEn_yfYjjbFUhxjAGSUoerWOP6DHS2qqeQyX-OaVQrNtAZ-4nWaVrQ&s=10'
+};
+
+function F(id, marca, nombre, p5, salida, corazon, fondo, c1, c2, dupe='', fem=false){
+  const fallback = bottleSVG(c1, c2, marca, nombre);
+  return {
+    id, marca, nombre,
+    precios: mkP(p5, id),
+    desc10: p5*2 - precio10ml(p5, id),
+    salida, corazon, fondo,
+    imagen: FOTO_URLS[id] || fallback,
+    fallback,
+    dupe, fem
+  };
+}
+
+const FRAGANCIAS = [
+  F(1,'Armaf','Mandarin Sky',15,'Mandarina, Naranja, Azafrán, Salvia','Caramelo, Haba Tonka, Tagete','Ambroxan, Cedro, Vetiver','#d97a1f','#5c2b04'),
+  F(2,'Armaf','Odyssey Mega',13,'Bergamota, Naranja, Menta','Notas Florales, Especias','Almizcle, Ámbar, Maderas','#1b3b6f','#081426'),
+  F(3,'Armaf','Odyssey Aqua',16,'Toronja, Menta, Romero','Ciprés, Lavanda, Violeta','Ambroxan, Almizcle, Notas Amaderadas','#1e8f9e','#05343a'),
+  F(4,'Armaf','Tag Rojo',15,'Cítricos, Bergamota, Menta','Especias, Notas Verdes','Ámbar, Maderas, Almizcle','#c62828','#5a0d0d'),
+  F(5,'Armaf','Club de Nuit Intense',15,'Limón, Piña, Grosella Negra, Bergamota','Abedul, Jazmín, Rosa','Almizcle, Ámbar Gris, Pachulí, Vainilla','#1a1a1a','#000000','Dupe Creed Aventus'),
+  F(6,'Armaf','Club de Nuit Sillage',16,'Bergamota, Limón, Lima','Té Verde, Jazmín, Rosa','Almizcle, Ámbar, Notas Amaderadas','#cfd8dc','#607d8b','Dupe Creed Silver Mountain Water'),
+  F(7,'Maison Alhambra','Sceptre Malachite',15,'Notas Verdes, Cítricos','Maderas, Especias','Ámbar, Almizcle','#2e7d32','#0d3b11'),
+  F(8,'Hayati','Hayati',13,'Bergamota, Toronja','Notas Acuáticas, Lauriel','Ámbar Gris, Maderas','#1565c0','#0a2e57','Dupe Invictus Paco Rabanne'),
+  F(9,'Royce','Royce Blue',10,'Toronja, Limón, Menta','Jengibre, Nuez Moscada, Jazmín','Incienso, Ámbar, Cedro','#283593','#0d1347','Dupe Bleu de Chanel'),
+  F(10,'Lattafa','Suqraat',12,'Bergamota, Limón','Notas Acuáticas, Lavanda','Ámbar Gris, Pachulí','#2e7d32','#102e13','Dupe Acqua di Gio Profumo'),
+  F(11,'Fragrance World','Darefull',10,'Manzana, Canela, Bergamota','Lavanda, Notas Florales','Vainilla, Ámbar, Maderas','#4e342e','#1e1310'),
+  F(12,'Silverado','Silverado 83',10,'Pimienta, Cítricos','Cardamomo, Cuero, Iris','Sándalo, Cedro, Ámbar','#8d6e63','#3e2723','Dupe Santal 33'),
+  F(13,'Majestic','Majestic Kurl',10,'Frutas Dulces, Cítricos','Flores Blancas','Vainilla, Almizcle','#ec407a','#7b1b45','',true),
+  F(14,'Turath','Turath Intense',10,'Especias, Bergamota','Maderas, Ámbar','Almizcle, Vainilla','#6d4c41','#291811'),
+  F(15,'My Pride','My Pride',10,'Bergamota, Notas Verdes','Flor de Azahar, Especias','Almizcle, Ámbar, Maderas','#37474f','#121b1f','Dupe YSL MYSLF'),
+  F(16,'Falcone','Falcone Black',10,'Cítricos, Pimienta','Especias, Cuero','Ámbar, Maderas','#212121','#000000'),
+  F(17,'Oxana','Oxana Rouge',10,'Frutas Rojas, Cítricos','Rosas, Notas Florales','Almizcle, Vainilla','#ad1457','#4a0624','',true),
+  F(18,'Eclaire','Eclaire Banofi',14,'Caramelo, Café, Leche','Bizcocho, Notas Dulces','Vainilla, Almizcle','#a1887f','#4e342e','',true),
+  F(19,'Lattafa','Qaed al Fursan Untamed',12,'Piña, Bergamota','Notas Dulces, Especias','Ámbar, Maderas','#1565c0','#062b59','Dupe Versace Eros / Najim'),
+  F(20,'Tonic Ice','Tonic Ice',11,'Limón, Manzana, Bergamota','Notas Acuáticas, Lavanda','Almizcle, Cedro','#4fc3f7','#0277bd','Dupe Dolce & Gabbana Light Blue'),
+  F(21,'Lattafa','Khamrah Classic',15,'Canela, Nuez Moscada, Bergamota','Dátiles, Praliné, Tuberosa','Vainilla, Haba Tonka, Ámbar','#b8860b','#4a3304'),
+  F(22,'Lattafa','Asad Bourbon',16,'Lavanda, Ciruela Mirabel, Pimienta Rosa','Cacao, Nuez Moscada, Davana','Vainilla Bourbon, Ámbar, Vetiver','#6b3f1d','#2b1606'),
+  F(23,'Lattafa','Asad Clásico',14,'Pimienta Negra, Piña, Tabaco','Café, Iris','Pachulí, Vainilla, Ámbar','#1a1a1a','#000000'),
+  F(24,'Lattafa','Sublime',15,'Manzana, Lichi, Rosa','Ciruela, Jazmín','Vainilla, Musgo de Roble, Pachulí','#d84315','#5b1404'),
+  F(25,'Lattafa','Honor and Glory',14,'Piña, Crème Brûlée','Benjuí, Canela, Cúrcuma, Pimienta Negra','Vainilla, Sándalo, Cachemira, Musgo','#2f5d3a','#0d2413'),
+  F(26,'Lattafa','Yara Moi',13,'Jazmín, Melocotón','Caramelo, Notas Florales','Ámbar, Pachulí','#b89b5e','#4f3f1d','',true),
+  F(27,'Lattafa','Yara Tous',13,'Mango, Coco, Maracuyá','Notas Tropicales, Jazmín','Vainilla, Almizcle, Ámbar','#e07b2f','#6e3208','',true),
+  F(28,'Lattafa','Yara Candy',13,'Frutas Dulces, Notas Florales','Vainilla, Caramelo','Almizcle, Ámbar','#f48fb1','#7a2c4a','',true),
+  F(29,'Lattafa','Yara Pink',13,'Frutas Dulces, Notas Florales','Vainilla, Caramelo','Almizcle, Ámbar','#e06b9a','#7a2c4a','',true),
+  F(30,'Rasasi','Hawas Ice',16,'Manzana Helada, Limón, Bergamota, Anís Estrellado','Ciruela, Azahar, Cardamomo','Almizcle, Ámbar, Madera de Deriva, Musgo','#64b5f6','#0d3c61'),
+  F(31,'Rasasi','Hawas Malibú',16,'Piña, Naranja, Toronja','Ámbar, Iris, Lavanda','Haba Tonka, Almizcle, Pachulí','#0f7c7b','#04302f'),
+  F(32,'Rasasi','Hawas Kobra',16,'Notas Verdes, Cítricos, Pimienta','Especias, Notas Amaderadas','Almizcle, Ámbar','#1b5e20','#051f08'),
+  F(33,'Rasasi','Hawas Tropical',16,'Agua de Coco, Higo, Bergamota','Coco, Menta, Ylang-Ylang','Haba Tonka, Sándalo, Ámbar','#00897b','#003d36'),
+  F(34,'Rasasi','Hawas For Him',15,'Bergamota, Manzana, Limón, Canela','Notas Acuáticas, Ciruela, Azahar, Cardamomo','Ámbar Gris, Almizcle, Pachulí, Madera a la Deriva','#6a1b9a','#260733'),
+  F(35,'Rasasi','Hawas Pink',14,'Neroli, Canela, Nuez Moscada','Azahar, Tuberosa, Malvavisco','Algodón de Azúcar, Vainilla, Haba Tonka','#d46a8c','#7a2c45','',true),
+  F(36,'Veneno','Veneno Black',20,'Especias, Cítricos','Maderas, Ámbar','Almizcle, Vainilla','#111111','#000000'),
+  F(37,'Veneno','Veneno Bianco',20,'Cítricos, Flores Blancas','Notas Dulces, Especias','Almizcle, Ámbar','#eceff1','#90a4ae','',true),
+  F(38,'Al Haramain','Amber Oud Gold',20,'Bergamota, Notas Verdes, Piña','Ámbar, Oud, Notas Dulces','Vainilla, Almizcle, Maderas','#c8a24a','#3d2a0c'),
+  F(39,'Al Haramain','Amber Oud Aqua Dubai',20,'Notas Acuáticas, Cítricos, Bergamota','Ámbar, Oud, Especias Suaves','Almizcle, Maderas, Ámbar','#3f8fa8','#0c2f3d')
+];
+
+const COMBOS = [
+  {id:'brisa-artica',nombre:'Brisa Ártica',categoria:'Hombre',activo:true,descripcion:'Hombre · Frescos · Hawas Ice, Odyssey Aqua y Hawas Tropical · 3 x 5 ml',perfumes:[{id:30,size:'5ml'},{id:3,size:'5ml'},{id:33,size:'5ml'}],precio:48},
+  {id:'noche-magnetica',nombre:'Noche Magnética',categoria:'Hombre',activo:true,descripcion:'Hombre · Citas & Noches · Mandarin Sky, Club de Nuit Intense y Asad Clásico · 3 x 5 ml',perfumes:[{id:1,size:'5ml'},{id:5,size:'5ml'},{id:23,size:'5ml'}],precio:44},
+  {id:'el-y-ella',nombre:'Él y Ella',categoria:'Hombre',activo:true,descripcion:'Hombre · Mixto · Asad Bourbon, Yara Moi y Hawas For Him · 3 x 5 ml',perfumes:[{id:22,size:'5ml'},{id:26,size:'5ml'},{id:34,size:'5ml'}],precio:44},
+  {id:'encanto-nocturno',nombre:'Encanto Nocturno 🌸',categoria:'Mujer',activo:true,descripcion:'Mujer · Dulce & Nocturno · Veneno Bianco, Hawas Pink y Yara Pink · 3 x 5 ml',perfumes:[{id:37,size:'5ml'},{id:35,size:'5ml'},{id:29,size:'5ml'}],precio:47},
+  {id:'floral-frutal',nombre:'Floral Frutal 🌸',categoria:'Mujer',activo:true,descripcion:'Mujer · Floral & Frutal · Yara Moi, Yara Tous y Majestic Kurl · 3 x 5 ml',perfumes:[{id:26,size:'5ml'},{id:27,size:'5ml'},{id:13,size:'5ml'}],precio:36},
+  {id:'brisa-dulce',nombre:'Brisa Dulce 🌸',categoria:'Mujer',activo:true,descripcion:'Mujer · Dulce & Fresco · Eclaire Banofi, Oxana Rouge y Yara Candy · 3 x 5 ml',perfumes:[{id:18,size:'5ml'},{id:17,size:'5ml'},{id:28,size:'5ml'}],precio:37}
+];
+
+const NOTAS_DESTACADAS = ['Vainilla','Ámbar','Café','Canela','Cítricos','Menta','Coco','Piña','Maderas','Almizcle','Jazmín','Notas Dulces'];
+const $ = (s,r=document)=>r.querySelector(s), $$ = (s,r=document)=>Array.from(r.querySelectorAll(s));
+const el = id=>document.getElementById(id);
+const byId = id=>FRAGANCIAS.find(f=>f.id===id);
+const norm = s=>String(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+const sizeLabel = k=>k.replace('ml',' ml');
+const fmt = v=>'S/ '+Number(v||0).toFixed(2);
+
+let bag=[], qvId=null, qvSize='5ml', timer=null;
+const cardSize = {};
+FRAGANCIAS.forEach(f=>{ cardSize[f.id] = '5ml'; });
+
+function itemDecants(e){ return e.type === 'combo' ? (e.n || 3) : 1; }
+const comboVisible = c => !!c && c.activo && Number.isFinite(c.precio) && c.perfumes.length > 0 && c.perfumes.every(p => byId(p.id) && SIZES.includes(p.size));
+const comboDetalle = c => c.perfumes.map(p => { const f=byId(p.id); return f ? `${f.nombre} ${sizeLabel(p.size)}` : ''; }).filter(Boolean).join(', ');
+const comboItem = (c,qty) => ({type:'combo',id:'combo-'+c.id,nombre:c.nombre,marca:'JHOAN DECANTS',size:'combo',unitPrice:c.precio,qty,n:c.perfumes.length,detalle:comboDetalle(c)});
+const looseItem = (f,size,qty) => ({id:f.id,nombre:f.nombre,marca:f.marca,size,unitPrice:f.precios[size],qty});
+function totalOrderDecants(list = bag){ return list.reduce((sum, e) => sum + itemDecants(e) * e.qty, 0); }
+function maxSelectableNow(){ return Math.max(0, MAX_ORDER_DECANTS - totalOrderDecants()); }
+
+function loadBag(){
+  try{
+    const raw=localStorage.getItem(STORAGE_KEY), arr=raw?JSON.parse(raw):[];
+    if(!Array.isArray(arr)) return [];
+    const loaded=[]; let used=0;
+    for(const e of arr){
+      if(!e) continue;
+      let item;
+      if(e.type==='combo'){
+        const c=COMBOS.find(x=>'combo-'+x.id===e.id && comboVisible(x));
+        if(!c) continue; item=comboItem(c,0);
+      }else{
+        const f=byId(+e.id);
+        if(!f || !SIZES.includes(e.size)) continue; item=looseItem(f,e.size,0);
+      }
+      const per=itemDecants(item);
+      const q=Math.min(Math.floor((MAX_ORDER_DECANTS-used)/per), Math.max(0,Math.floor(+e.qty||0)));
+      if(q<=0) continue;
+      item.qty=q; loaded.push(item); used+=q*per;
+    }
+    return loaded;
+  }catch(_){ return []; }
+}
+function saveBag(){ try{localStorage.setItem(STORAGE_KEY,JSON.stringify(bag));}catch(_){} }
+bag=loadBag();
+
+function toast(msg,withBtn=false){
+  el('statusToastText').textContent=msg;
+  const b=el('toastBagBtn'); if(b) b.hidden=!withBtn;
+  const t=el('statusToast'); if(t) t.classList.add('show');
+  clearTimeout(timer);
+  timer=setTimeout(()=>{ if(t) t.classList.remove('show'); }, withBtn ? 4200 : 2600);
+}
+function bump(){ const b=el('bagBadgeCount'); if(b){ b.classList.remove('bump'); void b.offsetWidth; b.classList.add('bump'); } }
+
+function openLayer(t){ if(!t||t.classList.contains('is-open')) return; t.classList.remove('hidden'); t.classList.add('flex'); void t.offsetWidth; t.classList.add('is-open'); document.body.style.overflow='hidden'; }
+function closeLayer(t){ if(!t) return; t.classList.remove('is-open'); document.body.style.overflow=''; setTimeout(()=>{ if(!t.classList.contains('is-open')){ t.classList.add('hidden'); t.classList.remove('flex'); } },240); }
+const openBag=()=>openLayer(el('bagDrawer'));
+const closeBag=()=>closeLayer(el('bagDrawer'));
+const closeQv=()=>closeLayer(el('quickViewModal'));
+
+/* PESTAÑAS (Opción 2) */
+let activeTab = 'perfumes';
+function setTab(name, scrollToTabs = false){
+  activeTab = name;
+  $$('.tab-btn').forEach(b=>b.setAttribute('aria-selected', String(b.dataset.tab===name)));
+  $$('.tab-panel').forEach(p=>p.classList.toggle('is-active', p.id==='panel-'+name));
+  if(scrollToTabs){
+    const nav = $('.tabs-wrap');
+    const hdr = $('.hdr');
+    if(nav){
+      const y = nav.getBoundingClientRect().top + window.scrollY - (hdr ? hdr.offsetHeight : 0);
+      window.scrollTo({top: Math.max(0, y), behavior: 'smooth'});
+    }
+  }
+}
+$$('.tab-btn').forEach(b=>b.addEventListener('click', ()=>setTab(b.dataset.tab, true)));
+document.addEventListener('click', e=>{
+  const t = e.target.closest('[data-go-tab]');
+  if(t){ e.preventDefault(); setTab(t.dataset.goTab, true); }
+  const s = e.target.closest('[data-scroll]');
+  if(s){
+    e.preventDefault();
+    const id = s.dataset.scroll;
+    if(id==='top') window.scrollTo({top:0,behavior:'smooth'});
+    else { const target=el(id); if(target) target.scrollIntoView({behavior:'smooth',block:'start'}); }
+  }
+});
+
+/* ARMA TU COMBO */
+const arma = { sel:new Set(), q:'', flt:'all', brand:'all' };
+
+function populateBrands(){
+  const sel = el('armaBrand'); if(!sel) return;
+  const brands = Array.from(new Set(FRAGANCIAS.map(f=>f.marca))).sort((a,b)=>a.localeCompare(b,'es'));
+  sel.innerHTML = '<option value="all">Todas las marcas</option>' + brands.map(b=>`<option value="${esc(b)}">${esc(b)}</option>`).join('');
+}
+
+function passesFilter(f){
+  const p = f.precios['5ml'];
+  if(arma.flt === 'hombre' && f.fem) return false;
+  if(arma.flt === 'mujer' && !f.fem) return false;
+  if(arma.flt === 'dupe' && !f.dupe) return false;
+  if(arma.flt === 'bajo' && !(p >= 10 && p <= 13)) return false;
+  if(arma.flt === 'alto' && !(p >= 14 && p <= 20)) return false;
+  if(arma.flt === 'ahorro' && !(f.desc10 > 0)) return false;
+  if(arma.brand !== 'all' && f.marca !== arma.brand) return false;
+  const term = norm(arma.q.trim());
+  if(term && !norm(`${f.nombre} ${f.marca} ${f.salida} ${f.corazon} ${f.fondo} ${f.dupe}`).includes(term)) return false;
+  return true;
+}
+
+function renderArmaGrid(){
+  const list = FRAGANCIAS.filter(passesFilter);
+  const cntEl = el('armaShownCount'); if(cntEl) cntEl.textContent = `Mostrando ${list.length} de ${FRAGANCIAS.length} fragancias`;
+  const rst = el('armaResetBtn');
+  const hasActive = arma.flt !== 'all' || arma.brand !== 'all' || arma.q.trim() !== '';
+  if(rst) rst.classList.toggle('hidden', !hasActive);
+  if(!list.length){
+    el('armaGrid').innerHTML = '<p style="grid-column:1/-1;font-size:.85rem;color:var(--g4);padding:1rem 0">No hay fragancias con ese filtro. Prueba limpiando los filtros.</p>';
+    updateArmaSum(); return;
+  }
+  el('armaGrid').innerHTML = list.map(f=>{
+    const sz = cardSize[f.id] || '5ml';
+    const save = f.desc10 > 0 ? `<span class="save-badge">Ahorra S/ ${f.desc10} en 10 ml</span>` : '';
+    return `
+    <article class="arma-card ${arma.sel.has(f.id)?'is-selected':''}" data-id="${f.id}" tabindex="0" role="button" aria-pressed="${arma.sel.has(f.id)}" aria-label="Seleccionar ${esc(f.marca)} ${esc(f.nombre)}">
+      <div class="arma-card-media">
+        ${save}
+        <img src="${esc(f.imagen)}" data-fb="${esc(f.fallback)}" onerror="if(this.dataset.fb&&this.src!==this.dataset.fb){this.src=this.dataset.fb;this.dataset.fb=''}" alt="${esc(f.marca)} ${esc(f.nombre)}" loading="lazy" decoding="async">
+        <span class="arma-check">✓</span>
+      </div>
+      <div class="arma-card-body">
+        <p class="brand">${esc(f.marca)}${f.fem?' 🌸':''}</p>
+        <h4>${esc(f.nombre)}</h4>
+        ${f.dupe?`<span class="dupe-tag">${esc(f.dupe)}</span>`:''}
+        <div class="arma-sizes-row" role="group" aria-label="Presentación">
+          ${SIZES.map(s=>`<button type="button" class="sz-pill ${s===sz?'is-on':''}" data-sz="${s}" data-fid="${f.id}" aria-pressed="${s===sz}">${sizeLabel(s)}</button>`).join('')}
+        </div>
+        <div class="arma-price-row">
+          <strong data-price="${f.id}">S/ ${f.precios[sz]}</strong>
+          <button type="button" class="arma-plus" data-plus="${f.id}" aria-label="Agregar ${esc(f.nombre)} suelto">+</button>
+        </div>
+        <button type="button" class="arma-info" data-info="${f.id}">Ver notas</button>
+      </div>
+    </article>`;
+  }).join('');
+
+  $$('.arma-card').forEach(card=>{
+    const toggle = ()=>{
+      const id=+card.dataset.id;
+      if(arma.sel.has(id)){ arma.sel.delete(id); card.classList.remove('is-selected'); }
+      else {
+        const cap = maxSelectableNow();
+        if(cap <= 0){ toast(`Ya tienes ${MAX_ORDER_DECANTS} decants en el carrito`, true); return; }
+        if(arma.sel.size >= cap){ toast(`Solo puedes agregar ${cap} decant${cap===1?'':'s'} más (máx. ${MAX_ORDER_DECANTS} por pedido)`); return; }
+        arma.sel.add(id); card.classList.add('is-selected');
+      }
+      card.setAttribute('aria-pressed', String(arma.sel.has(id)));
+      updateArmaSum();
+    };
+    card.addEventListener('click',e=>{ if(e.target.closest('[data-plus]')||e.target.closest('[data-info]')||e.target.closest('[data-sz]')) return; toggle(); });
+    card.addEventListener('keydown',e=>{ if(e.key==='Enter' || e.key===' '){ if(e.target.closest('[data-plus]')||e.target.closest('[data-info]')||e.target.closest('[data-sz]')) return; e.preventDefault(); toggle(); } });
+  });
+  $$('[data-sz]').forEach(btn=>{ btn.addEventListener('click', e=>{ e.stopPropagation(); const fid=+btn.dataset.fid, sz=btn.dataset.sz; cardSize[fid]=sz; const card=btn.closest('.arma-card'); if(card){ $$('.sz-pill',card).forEach(b=>{ const on=b.dataset.sz===sz; b.classList.toggle('is-on',on); b.setAttribute('aria-pressed',String(on)); }); const pr=$(`[data-price="${fid}"]`,card); const f=byId(fid); if(pr && f) pr.textContent='S/ '+f.precios[sz]; } if(arma.sel.has(fid)) updateArmaSum(); }); });
+  $$('[data-plus]').forEach(b=>b.addEventListener('click',e=>{ e.stopPropagation(); const id=+b.dataset.plus; addItem(id, cardSize[id]||'5ml', 1); }));
+  $$('[data-info]').forEach(b=>b.addEventListener('click',e=>{ e.stopPropagation(); openQuickView(+b.dataset.info); }));
+  updateArmaSum();
+}
+
+function updateArmaSum(){
+  const cap = maxSelectableNow();
+  const ids=Array.from(arma.sel); const n=ids.length; let sum=0;
+  ids.forEach(id=>{ const f=byId(id); if(f) sum += f.precios[cardSize[id]||'5ml']; });
+  el('armaNum').textContent = `${n}/${cap} disp.`;
+  el('armaSizeLabel').textContent = n ? SIZES.map(z=>[z,ids.filter(id=>(cardSize[id]||'5ml')===z).length]).filter(x=>x[1]).map(x=>`${x[1]} × ${sizeLabel(x[0])}`).join(' · ') : '5 ml / 10 ml';
+  el('armaTotal').textContent = fmt(sum);
+  el('armaHint').textContent = cap===0 ? 'Tu carrito ya alcanzó el límite de 6 decants.' : n===0 ? 'Toca las tarjetas para elegir tus decants.' : 'Listo para agregar al carrito.';
+  el('armaAddBtn').disabled = n===0 || cap===0;
+  const th=el('armaThumbs'); th.innerHTML='';
+  ids.forEach(id=>{ const f=byId(id); if(f){ const img=document.createElement('img'); img.className='arma-thumb'; img.src=f.imagen; img.alt=f.nombre; img.onerror=function(){ if(this.dataset.fb && this.src!==this.dataset.fb){ this.src=this.dataset.fb; this.dataset.fb=''; } }; img.dataset.fb=f.fallback; th.appendChild(img); } });
+  el('armaBarCount').textContent = `${n} ${n===1?'decant':'decants'}`;
+  el('armaBarTotal').textContent = fmt(sum);
+  el('armaBarAdd').disabled = n===0 || cap===0;
+  el('armaBar').classList.toggle('show', n>0);
+}
+
+function addSelectedToBag(){
+  const ids = Array.from(arma.sel); if(!ids.length) return;
+  const available = maxSelectableNow();
+  if(available <= 0){ toast(`Límite alcanzado: máximo ${MAX_ORDER_DECANTS} decants por pedido`, true); return; }
+  const toAdd = ids.slice(0, available);
+  toAdd.forEach(id=>addItem(id, cardSize[id]||'5ml', 1, {silent:true}));
+  if(toAdd.length < ids.length){ toast(`Solo se agregaron ${toAdd.length} decants (límite de ${MAX_ORDER_DECANTS} por pedido)`, true); }
+  else { toast(`${toAdd.length} ${toAdd.length===1?'decant agregado':'decants agregados'} al carrito`, true); }
+  arma.sel.clear(); renderArmaGrid();
+}
+
+/* COMBOS */
+let comboCat='all';
+function renderCombos(){
+  const g=el('combosGrid'); if(!g) return;
+  const vis=COMBOS.filter(comboVisible);
+  const cats=Array.from(new Set(vis.map(c=>c.categoria).filter(Boolean)));
+  const fb=el('comboFilters');
+  if(fb){ fb.classList.toggle('hidden',cats.length<2); fb.innerHTML=['all',...cats].map(c=>`<button type="button" class="flt-chip" data-cc="${esc(c)}" aria-pressed="${comboCat===c}">${c==='all'?'Todos':esc(c)}</button>`).join(''); $$('[data-cc]',fb).forEach(b=>b.addEventListener('click',()=>{ comboCat=b.dataset.cc; renderCombos(); })); }
+  const list=vis.filter(c=>comboCat==='all'||c.categoria===comboCat);
+  g.innerHTML = list.map(c=>{
+    const n=c.perfumes.length, cols=n<=3?n:(n===4?2:3);
+    const th = c.perfumes.map(p=>{ const f=byId(p.id); return `<div class="combo-thumb"><img src="${esc(f.imagen)}" data-fb="${esc(f.fallback)}" onerror="if(this.dataset.fb&&this.src!==this.dataset.fb){this.src=this.dataset.fb;this.dataset.fb=''}" alt="${esc(f.nombre)}" loading="lazy"></div>`; }).join('');
+    return `<article class="combo-card">
+      <div class="combo-media"><span class="combo-badge">Combo${c.categoria?' · '+esc(c.categoria):''}</span><div class="combo-thumbs" style="grid-template-columns:repeat(${cols},1fr)">${th}</div></div>
+      <div class="combo-body">
+        <h3 class="combo-name">${esc(c.nombre)}</h3>
+        <p class="combo-desc">${esc(c.descripcion)}</p>
+        <span class="combo-price">${fmt(c.precio)} <small style="font-size:.65rem;font-weight:600;color:var(--g4)">· ${n} decants</small></span>
+        <button type="button" class="combo-add" data-c="${esc(c.id)}">Agregar combo</button>
+      </div>
+    </article>`;
+  }).join('');
+  $$('[data-c]',g).forEach(b=>b.addEventListener('click',()=>{ addCombo(COMBOS.find(x=>x.id===b.dataset.c)); b.textContent='Listo'; setTimeout(()=>b.textContent='Agregar combo',1000); }));
+}
+
+/* NOTAS */
+let notaActiva='Vainilla';
+function renderNotas(){
+  el('notasChips').innerHTML = NOTAS_DESTACADAS.map(n=>`<button type="button" class="nota-chip" data-n="${esc(n)}" aria-pressed="${notaActiva===n}">${esc(n)}</button>`).join('');
+  $$('[data-n]').forEach(b=>b.addEventListener('click',()=>{ notaActiva=b.dataset.n; renderNotas(); }));
+  const matches = FRAGANCIAS.filter(f=>norm([f.salida,f.corazon,f.fondo].join(' ')).includes(norm(notaActiva)));
+  el('notasRes').innerHTML = (matches.length?matches.slice(0,9):FRAGANCIAS.slice(0,6)).map(f=>`
+    <div class="nota-card">
+      <img src="${esc(f.imagen)}" data-fb="${esc(f.fallback)}" onerror="if(this.dataset.fb&&this.src!==this.dataset.fb){this.src=this.dataset.fb;this.dataset.fb=''}" alt="${esc(f.nombre)}" loading="lazy">
+      <div style="min-width:0"><small>${esc(f.marca)}</small><h4>${esc(f.nombre)}</h4><button type="button" class="btn btn-solid" data-nid="${f.id}">Ver · ${fmt(f.precios['5ml'])}</button></div>
+    </div>`).join('');
+  $$('[data-nid]').forEach(b=>b.addEventListener('click',()=>openQuickView(+b.dataset.nid)));
+}
+
+/* ADD / COMBO */
+function addItem(id,size,qty=1,opts={}){
+  const f=byId(id); if(!f) return;
+  if(totalOrderDecants() + qty > MAX_ORDER_DECANTS){ if(!opts.silent) toast(`Máximo ${MAX_ORDER_DECANTS} decants por pedido`, true); return; }
+  const ex = bag.find(e=>e.type!=='combo' && e.id===id && e.size===size);
+  if(ex) ex.qty += qty; else bag.push({id:f.id,nombre:f.nombre,marca:f.marca,size,unitPrice:f.precios[size],qty});
+  saveBag(); renderBag(); updateArmaSum(); bump();
+  if(!opts.silent) toast(`${f.nombre} · ${sizeLabel(size)}`, true);
+}
+function addCombo(combo){
+  if(!comboVisible(combo)) return;
+  const n=combo.perfumes.length;
+  if(totalOrderDecants() + n > MAX_ORDER_DECANTS){ toast(`Este combo cuenta como ${n} decants (máx. ${MAX_ORDER_DECANTS} por pedido)`, true); return; }
+  const ex = bag.find(e=>e.type==='combo' && e.id==='combo-'+combo.id);
+  if(ex) ex.qty += 1; else bag.push(comboItem(combo,1));
+  saveBag(); renderBag(); updateArmaSum(); bump(); toast(`${combo.nombre} agregado (${n} decants)`, true);
+}
+
+/* QUICK VIEW */
+function openQuickView(id){
+  const f=byId(id); if(!f) return;
+  qvId=id; qvSize=cardSize[id]||'5ml';
+  el('qvBrand').textContent=f.marca; el('qvName').textContent=f.nombre;
+  const dupeEl=el('qvDupe'); if(f.dupe){ dupeEl.textContent=f.dupe; dupeEl.classList.remove('hidden'); } else dupeEl.classList.add('hidden');
+  el('qvImageFrame').innerHTML=`<img src="${esc(f.imagen)}" data-fb="${esc(f.fallback)}" onerror="if(this.dataset.fb&&this.src!==this.dataset.fb){this.src=this.dataset.fb;this.dataset.fb=''}" alt="${esc(f.marca)} ${esc(f.nombre)}">`;
+  el('qvCounter').textContent = f.marca;
+  el('qvTopNotes').innerHTML = f.salida.split(',').map(n=>`<span class="note">${esc(n.trim())}</span>`).join('');
+  el('qvHeartNotes').innerHTML = f.corazon.split(',').map(n=>`<span class="note">${esc(n.trim())}</span>`).join('');
+  el('qvBaseNotes').innerHTML = f.fondo.split(',').map(n=>`<span class="note">${esc(n.trim())}</span>`).join('');
+  el('qvSizesContainer').innerHTML = SIZES.map(s=>`<button type="button" data-qvsz="${s}" aria-pressed="${s===qvSize}">${sizeLabel(s)}<span>S/ ${f.precios[s]}</span></button>`).join('');
+  $$('[data-qvsz]').forEach(b=>b.addEventListener('click',()=>{ qvSize=b.dataset.qvsz; $$('[data-qvsz]').forEach(x=>x.setAttribute('aria-pressed', String(x.dataset.qvsz===qvSize))); updateQvPrice(f); }));
+  updateQvPrice(f);
+  el('qvNotesCurtain').classList.remove('is-open'); el('qvNotesToggleBtn').classList.remove('is-open'); el('qvNotesToggleBtn').setAttribute('aria-expanded','false');
+  openLayer(el('quickViewModal'));
+}
+function updateQvPrice(f){ el('qvPriceDisplay').textContent = fmt(f.precios[qvSize]); el('qvSaveNote').textContent = (qvSize==='10ml' && f.desc10>0) ? `Ahorras S/ ${f.desc10} vs. 2 × 5 ml` : ''; }
+el('qvNotesToggleBtn').addEventListener('click',()=>{ const c=el('qvNotesCurtain'), b=el('qvNotesToggleBtn'); const open=c.classList.toggle('is-open'); b.classList.toggle('is-open',open); b.setAttribute('aria-expanded',String(open)); b.textContent = open ? 'Notas ▴' : 'Notas ▾'; });
+el('closeQuickViewBtn').addEventListener('click',closeQv);
+el('quickViewModal').addEventListener('click',e=>{ if(e.target===el('quickViewModal')) closeQv(); });
+el('qvAddBagBtn').addEventListener('click',()=>{ if(qvId==null) return; addItem(qvId,qvSize,1); closeQv(); });
+
+/* ENTREGA (sin perder estado al editar carrito) */
+const entrega = {modo:'', punto:''};
+let entregaConfirmada = false;
+let renderedModo = '';
+const CAMPOS = {
+  shalom:[
+    {k:'nombre',w:'Nombre completo',l:'Nombre completo del destinatario',ac:'name'},
+    {k:'dni',w:'DNI',l:'DNI del destinatario (8 dígitos)',im:'numeric',max:8,re:/^\d{8}$/},
+    {k:'cel',w:'Celular',l:'Celular de contacto',im:'numeric',ac:'tel-national',max:9,re:/^9\d{8}$/},
+    {k:'departamento',w:'Departamento',type:'select'},
+    {k:'provincia',w:'Provincia',type:'select'},
+    {k:'agencia',w:'Agencia Shalom',type:'select'}
+  ],
+  contra:[
+    {k:'nombre',w:'Recibe',l:'Nombre de quien recibe',ac:'name'},
+    {k:'cel',w:'Celular',l:'Celular de contacto',im:'tel',ac:'tel-national',max:9,re:/^9\d{8}$/},
+    {k:'horario',w:'Día/hora preferidos',l:'Día y hora preferidos (opcional)',opt:true}
+  ]
+};
+const campoId = (m,k)=>`ent-${m}-${k}`;
+const clean = s=>String(s||'').replace(/[*_~`<>]/g,'').replace(/\s+/g,' ').trim().slice(0,120);
+const valCampo = (m,k)=>{ const i=el(campoId(m,k)); if(!i)return ''; const v=i.tagName==='SELECT' ? (i.selectedIndex>0 ? i.options[i.selectedIndex].text : '') : i.value; return clean(v); };
+
+/* AGENCIAS SHALOM */
+let AGENCIAS = null;
+let agenciasPromise = null;
+let agenciasError = false;
+function cargarAgencias(){
+  if(agenciasPromise) return agenciasPromise;
+  agenciasPromise = fetch(AGENCIAS_URL)
+    .then(r=>{ if(!r.ok) throw new Error('HTTP '+r.status); return r.json(); })
+    .then(arr=>{
+      AGENCIAS = Array.isArray(arr) ? arr.filter(a=>a && a.estado === 'ATENDIENDO EN ESTE MOMENTO') : [];
+      agenciasError = false;
+      return AGENCIAS;
+    })
+    .catch(e=>{ console.error('Error cargando agencias:', e); AGENCIAS = []; agenciasError = true; return []; });
+  return agenciasPromise;
+}
+function agenciasDeptos(){ if(!AGENCIAS) return []; return Array.from(new Set(AGENCIAS.map(a=>a.departamento).filter(Boolean))).sort((a,b)=>a.localeCompare(b,'es')); }
+function agenciasProvs(dep){ if(!AGENCIAS) return []; return Array.from(new Set(AGENCIAS.filter(a=>a.departamento===dep).map(a=>a.provincia).filter(Boolean))).sort((a,b)=>a.localeCompare(b,'es')); }
+function agenciasDeProv(dep,prov){ if(!AGENCIAS) return []; return AGENCIAS.filter(a=>a.departamento===dep && a.provincia===prov).sort((a,b)=>a.nombre.localeCompare(b.nombre,'es')); }
+function findAgencia(dep,prov,nombre){ if(!AGENCIAS) return null; return AGENCIAS.find(a=>a.departamento===dep && a.provincia===prov && a.nombre===nombre) || null; }
+
+function envioInfo(){
+  if(entrega.modo==='shalom') return {monto:0, texto:'Se coordina', pend:true};
+  if(entrega.modo==='contra') return {monto:0, texto:'Por confirmar', pend:true};
+  return {monto:0, texto:'Elige entrega', pend:true};
+}
+
+function renderCampos(modo){
+  const cont = el(modo==='shalom' ? 'entShalomF' : 'entContraF'); if(!cont) return;
+  if(modo==='contra'){
+    cont.innerHTML = `
+      <p class="ent-lab">Punto de encuentro</p>
+      <div class="ent-puntos" id="entPuntos" role="group" aria-label="Punto de encuentro">
+        ${PUNTOS_CONTRA.map(p=>`<button type="button" data-punto="${esc(p)}" aria-pressed="${entrega.punto===p}">${esc(p)}</button>`).join('')}
+      </div>
+      ${CAMPOS.contra.map(c=>`<label class="fld">${esc(c.w)}<input id="${campoId('contra',c.k)}" type="text" inputmode="${c.im||'text'}" ${c.max?`maxlength="${c.max}"`:''} autocomplete="${c.ac||'off'}" placeholder="${esc(c.l)}"></label>`).join('')}
+    `;
+    $$('[data-punto]',cont).forEach(b=>b.addEventListener('click',()=>{
+      entrega.punto=b.dataset.punto;
+      el('entPuntos')?.classList.remove('ent-inv');
+      $$('[data-punto]',cont).forEach(x=>x.setAttribute('aria-pressed',String(x.dataset.punto===entrega.punto)));
+    }));
+    return;
+  }
+  cont.innerHTML = `
+    <label class="fld">Nombre completo<input id="${campoId('shalom','nombre')}" type="text" autocomplete="name" placeholder="Nombre completo del destinatario"></label>
+    <label class="fld">DNI<input id="${campoId('shalom','dni')}" type="text" inputmode="numeric" maxlength="8" autocomplete="off" placeholder="DNI (8 dígitos)"></label>
+    <label class="fld">Celular<input id="${campoId('shalom','cel')}" type="text" inputmode="numeric" maxlength="9" autocomplete="tel-national" placeholder="Celular (9 dígitos)"></label>
+    <label class="fld">Departamento<select id="${campoId('shalom','departamento')}"><option value="">Cargando…</option></select></label>
+    <label class="fld">Provincia<select id="${campoId('shalom','provincia')}" disabled><option value="">Elige departamento</option></select></label>
+    <label class="fld">Agencia Shalom<select id="${campoId('shalom','agencia')}" disabled><option value="">Elige provincia</option></select></label>
+    <p class="agency-help" id="agenciaHelp"></p>
+  `;
+  cargarAgencias().then(()=>{
+    const depSel = el(campoId('shalom','departamento'));
+    const provSel = el(campoId('shalom','provincia'));
+    const agSel = el(campoId('shalom','agencia'));
+    const help = el('agenciaHelp');
+    if(!depSel || !provSel || !agSel || !help) return;
+    if(agenciasError || !AGENCIAS.length){
+      depSel.innerHTML = '<option value="">No se pudieron cargar agencias</option>';
+      depSel.disabled = true;
+      help.textContent = 'No se pudo cargar la lista de agencias Shalom. Puedes escribirnos por WhatsApp indicando tu destino.';
+      return;
+    }
+    const deps = agenciasDeptos();
+    depSel.disabled = false;
+    depSel.innerHTML = '<option value="">Elige departamento</option>' + deps.map(d=>`<option value="${esc(d)}">${esc(d)}</option>`).join('');
+    depSel.addEventListener('change',()=>{
+      const dep = depSel.value;
+      provSel.innerHTML = '<option value="">Elige provincia</option>' + agenciasProvs(dep).map(p=>`<option value="${esc(p)}">${esc(p)}</option>`).join('');
+      provSel.disabled = !dep;
+      agSel.innerHTML = '<option value="">Elige provincia primero</option>';
+      agSel.disabled = true;
+      help.textContent = '';
+    });
+    provSel.addEventListener('change',()=>{
+      const dep = depSel.value, prov = provSel.value;
+      const list = agenciasDeProv(dep,prov);
+      agSel.innerHTML = '<option value="">Elige agencia</option>' + list.map(a=>`<option value="${esc(a.nombre)}">${esc(a.nombre)}</option>`).join('');
+      agSel.disabled = !prov || !list.length;
+      help.textContent = '';
+    });
+    agSel.addEventListener('change',()=>{
+      const a = findAgencia(depSel.value, provSel.value, agSel.value);
+      if(a){
+        const horario = `${a.hora_atencion||''}${a.hora_domingo?` · ${a.hora_domingo}`:''}`;
+        help.innerHTML = `<b>Dirección:</b> ${esc(a.direccion)}<br><b>Horario:</b> ${esc(horario)}`;
+      } else { help.textContent = ''; }
+    });
+  });
+}
+
+function renderEntrega(forceRebuild = false){
+  $$('#entModos button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.ent===entrega.modo)));
+  if(!entrega.modo){
+    el('entShalom').classList.add('hidden');
+    el('entContra').classList.add('hidden');
+    renderedModo = '';
+    return;
+  }
+  el('entShalom').classList.toggle('hidden', entrega.modo!=='shalom');
+  el('entContra').classList.toggle('hidden', entrega.modo!=='contra');
+  if(forceRebuild || renderedModo !== entrega.modo){
+    renderedModo = entrega.modo;
+    if(entrega.modo==='shalom'){ renderCampos('shalom'); renderShalomActions(); }
+    else { renderCampos('contra'); renderContraActions(); }
+  }
+}
+
+function renderShalomActions(){
+  el('shalomActions').innerHTML = `<button type="button" class="delivery-back" id="shalomBack">Volver</button><button type="button" class="delivery-next" id="shalomNext">Continuar</button>`;
+  el('shalomBack').addEventListener('click',()=>{ entrega.modo=''; entregaConfirmada=false; el('shalomReview').classList.add('hidden'); renderEntrega(true); updateBagTotals(); });
+  el('shalomNext').addEventListener('click',()=>{ if(validarShalom()){ entregaConfirmada=true; renderShalomReview(); } });
+}
+function renderContraActions(){
+  el('contraActions').innerHTML = `<button type="button" class="delivery-back" id="contraBack">Volver</button><button type="button" class="delivery-next" id="contraNext">Continuar</button>`;
+  el('contraBack').addEventListener('click',()=>{ entrega.modo=''; entregaConfirmada=false; el('contraReview').classList.add('hidden'); renderEntrega(true); updateBagTotals(); });
+  el('contraNext').addEventListener('click',()=>{ if(validarContra()){ entregaConfirmada=true; renderContraReview(); } });
+}
+
+function validarShalom(){
+  let ok=true;
+  for(const c of CAMPOS.shalom){
+    if(c.opt) continue;
+    const i=el(campoId('shalom',c.k)); if(!i) continue;
+    const v=i.value.trim();
+    if(!v || (c.re && !c.re.test(v))){ ok=false; i.classList.add('ent-inv'); } else i.classList.remove('ent-inv');
+  }
+  if(!ok) toast('Completa los campos de Shalom correctamente');
+  return ok;
+}
+function validarContra(){
+  let ok=true;
+  const puntos = el('entPuntos');
+  if(!entrega.punto){ ok=false; puntos?.classList.add('ent-inv'); } else puntos?.classList.remove('ent-inv');
+  for(const c of CAMPOS.contra){
+    if(c.opt) continue;
+    const i=el(campoId('contra',c.k)); if(!i) continue;
+    const v=i.value.trim();
+    if(!v || (c.re && !c.re.test(v))){ ok=false; i.classList.add('ent-inv'); } else i.classList.remove('ent-inv');
+  }
+  if(!ok) toast('Completa los datos de contraentrega y elige un punto');
+  return ok;
+}
+
+function renderShalomReview(){
+  const r=el('shalomReview'); r.classList.remove('hidden');
+  const dep=valCampo('shalom','departamento'), prov=valCampo('shalom','provincia'), nom=valCampo('shalom','agencia');
+  const a = findAgencia(dep,prov,nom);
+  const horario = a ? `${a.hora_atencion||''}${a.hora_domingo?` · ${a.hora_domingo}`:''}` : '';
+  r.innerHTML = `<div class="review-mark">✓</div>
+    <h3>Datos de envío listos</h3>
+    <p><b>${esc(valCampo('shalom','nombre'))}</b> · DNI ${esc(valCampo('shalom','dni'))} · Cel ${esc(valCampo('shalom','cel'))}</p>
+    <p>${esc(dep)} / ${esc(prov)}</p>
+    <p><b>Agencia:</b> ${esc(nom)}</p>
+    ${a?`<p><b>Dirección:</b> ${esc(a.direccion)}</p><p><b>Horario:</b> ${esc(horario)}</p>`:''}
+    <button type="button" class="delivery-edit" id="shalomEdit">Editar datos</button>`;
+  el('shalomEdit').addEventListener('click',()=>{ entregaConfirmada=false; r.classList.add('hidden'); updateBagTotals(); });
+  updateBagTotals();
+}
+function renderContraReview(){
+  const r=el('contraReview'); r.classList.remove('hidden');
+  r.innerHTML = `<div class="review-mark">✓</div>
+    <h3>Datos de contraentrega listos</h3>
+    <p><b>${esc(valCampo('contra','nombre'))}</b> · Cel ${esc(valCampo('contra','cel'))}</p>
+    <p>Punto: ${esc(entrega.punto)}</p>
+    <p>Horario: ${esc(valCampo('contra','horario')||'A coordinar')}</p>
+    <button type="button" class="delivery-edit" id="contraEdit">Editar datos</button>`;
+  el('contraEdit').addEventListener('click',()=>{ entregaConfirmada=false; r.classList.add('hidden'); updateBagTotals(); });
+  updateBagTotals();
+}
+
+$$('#entModos button').forEach(b=>b.addEventListener('click',()=>{
+  entrega.modo=b.dataset.ent; entregaConfirmada=false;
+  el('shalomReview').classList.add('hidden'); el('contraReview').classList.add('hidden');
+  renderEntrega(true);
+  updateBagTotals();
+}));
+
+/* BAG */
+function renderBag(){
+  const cont=el('bagItemsContainer');
+  const count=totalOrderDecants();
+  el('bagBadgeCount').textContent=String(bag.reduce((s,e)=>s+e.qty,0));
+  el('bagSummaryText').textContent = bag.length ? `${count} decant${count===1?'':'s'} en tu pedido` : 'Tu selección está vacía';
+  el('bagDecantsCountText').textContent = `${count}/${MAX_ORDER_DECANTS}`;
+  const subtotal = bag.reduce((s,e)=>s+e.unitPrice*e.qty,0);
+  el('bagDecantsSubText').textContent = fmt(subtotal);
+  if(!bag.length){
+    cont.innerHTML = '<p style="font-size:.8rem;color:var(--g4);padding:1rem 0;text-align:center">Tu carrito está vacío. Agrega decants o un combo.</p>';
+  } else {
+    cont.innerHTML = bag.map((e,i)=>{
+      const f = e.type==='combo' ? null : byId(e.id);
+      const img = f ? f.imagen : (byId(COMBOS.find(c=>'combo-'+c.id===e.id)?.perfumes[0]?.id)?.imagen || '');
+      const fb = f ? f.fallback : '';
+      const meta = e.type==='combo' ? e.detalle : `${e.marca} · ${sizeLabel(e.size)}`;
+      return `<div class="bag-row">
+        <div class="thumb"><img src="${esc(img)}" ${fb?`data-fb="${esc(fb)}" onerror="if(this.dataset.fb&&this.src!==this.dataset.fb){this.src=this.dataset.fb;this.dataset.fb=''}"`:''} alt="${esc(e.nombre)}"></div>
+        <div style="min-width:0"><p class="bag-name">${esc(e.nombre)}</p><p class="bag-meta">${esc(meta)}</p><p class="line">${fmt(e.unitPrice*e.qty)}</p></div>
+        <div class="bag-ctl"><div class="step"><button type="button" data-dec="${i}" aria-label="Quitar uno">−</button><span class="qty">${e.qty}</span><button type="button" data-inc="${i}" aria-label="Agregar uno">+</button></div><button type="button" data-del="${i}" class="link" style="min-height:auto;font-size:.66rem;padding:0">Quitar</button></div>
+      </div>`;
+    }).join('');
+    $$('[data-dec]',cont).forEach(b=>b.addEventListener('click',()=>{ const i=+b.dataset.dec; if(bag[i].qty>1) bag[i].qty--; else bag.splice(i,1); saveBag(); renderBag(); updateArmaSum(); }));
+    $$('[data-inc]',cont).forEach(b=>b.addEventListener('click',()=>{ const i=+b.dataset.inc; const per=itemDecants(bag[i]); if(totalOrderDecants()+per > MAX_ORDER_DECANTS){ toast(`Máximo ${MAX_ORDER_DECANTS} decants por pedido`, true); return; } bag[i].qty++; saveBag(); renderBag(); updateArmaSum(); bump(); }));
+    $$('[data-del]',cont).forEach(b=>b.addEventListener('click',()=>{ bag.splice(+b.dataset.del,1); saveBag(); renderBag(); updateArmaSum(); }));
+  }
+  el('bagGoDelivery').hidden = !bag.length;
+  el('entregaBox').hidden = !bag.length;
+  if(bag.length) renderEntrega(false);
+  updateBagTotals();
+}
+
+function updateBagTotals(){
+  const subtotal = bag.reduce((s,e)=>s+e.unitPrice*e.qty,0);
+  const info = envioInfo();
+  el('bagShipLabel').textContent = entrega.modo==='shalom' ? 'Envío Shalom' : entrega.modo==='contra' ? 'Contraentrega' : 'Entrega';
+  el('bagShippingText').textContent = info.texto;
+  el('bagSubtotalText').textContent = fmt(subtotal + (info.pend ? 0 : info.monto));
+  el('bagNote').textContent = info.pend ? 'El costo de entrega se coordina por WhatsApp.' : 'El costo de entrega ya está incluido.';
+  el('waSendBtn').disabled = !(bag.length>0 && entregaConfirmada);
+}
+
+/* WHATSAPP */
+function buildWaMessage(){
+  const lines=[];
+  lines.push('Hola JHOAN PERFUMERÍA, quiero hacer este pedido:'); lines.push('');
+  bag.forEach(e=>{
+    if(e.type==='combo'){ lines.push(`• ${e.nombre} (combo ${e.n} decants) x${e.qty} — ${fmt(e.unitPrice*e.qty)}`); lines.push(`   ${e.detalle}`); }
+    else { lines.push(`• ${e.nombre} ${sizeLabel(e.size)} x${e.qty} — ${fmt(e.unitPrice*e.qty)}`); }
+  });
+  const subtotal = bag.reduce((s,e)=>s+e.unitPrice*e.qty,0);
+  lines.push(''); lines.push(`Subtotal decants: ${fmt(subtotal)}`);
+  if(entrega.modo==='shalom'){
+    lines.push('Entrega: Envío por Shalom (costo por coordinar)');
+    lines.push(`Nombre: ${valCampo('shalom','nombre')}`);
+    lines.push(`DNI: ${valCampo('shalom','dni')}`);
+    lines.push(`Celular: ${valCampo('shalom','cel')}`);
+    lines.push(`Destino: ${valCampo('shalom','departamento')} / ${valCampo('shalom','provincia')}`);
+    const dep=valCampo('shalom','departamento'), prov=valCampo('shalom','provincia'), nom=valCampo('shalom','agencia');
+    const a = findAgencia(dep,prov,nom);
+    lines.push(`Agencia Shalom: ${nom}${a?` — ${a.direccion}`:''}`);
+    if(a) lines.push(`Horario: ${a.hora_atencion||''}${a.hora_domingo?` · ${a.hora_domingo}`:''}`);
+  } else if(entrega.modo==='contra'){
+    lines.push(`Entrega: Contraentrega en ${entrega.punto}`);
+    lines.push(`Recibe: ${valCampo('contra','nombre')}`);
+    lines.push(`Celular: ${valCampo('contra','cel')}`);
+    if(valCampo('contra','horario')) lines.push(`Horario: ${valCampo('contra','horario')}`);
+  }
+  lines.push(''); lines.push('Por favor confírmame stock y datos de pago. ¡Gracias!');
+  return lines.join('\n');
+}
+function sendWhatsApp(){
+  if(!bag.length || !entregaConfirmada) return;
+  const msg = buildWaMessage();
+  const url = `https://wa.me/${WHATSAPP_PHONE}?text=${encodeURIComponent(msg)}`;
+  const fb=el('waFallback'); if(fb){ fb.href=url; fb.classList.remove('hidden'); }
+  window.open(url,'_blank','noopener,noreferrer');
+}
+
+/* PROMOS INTERACTIVAS + ROTADOR */
+function irAPromo(tipo){
+  if(tipo==='save10'){
+    arma.flt='ahorro'; arma.brand='all'; arma.q='';
+    el('armaSearch').value=''; el('armaBrand').value='all';
+    $$('#armaFilters .flt-chip').forEach(x=>x.setAttribute('aria-pressed',String(x.dataset.flt==='ahorro')));
+    renderArmaGrid();
+    setTab('perfumes', true);
+  } else if(tipo==='combos'){
+    setTab('combos', true);
+  } else if(tipo==='haramain'){
+    arma.brand='Al Haramain'; arma.flt='all'; arma.q='';
+    el('armaSearch').value=''; el('armaBrand').value='Al Haramain';
+    $$('#armaFilters .flt-chip').forEach(x=>x.setAttribute('aria-pressed',String(x.dataset.flt==='all')));
+    renderArmaGrid();
+    setTab('perfumes', true);
+  }
+}
+document.addEventListener('click',e=>{
+  const b=e.target.closest('[data-promo]');
+  if(b){ irAPromo(b.dataset.promo); }
+});
+
+let promoIdx=0;
+function rotatePromo(){
+  const slides=$$('#promoTrack .promo-slide');
+  if(!slides.length) return;
+  slides[promoIdx].classList.remove('is-on');
+  promoIdx=(promoIdx+1)%slides.length;
+  slides[promoIdx].classList.add('is-on');
+}
+setInterval(rotatePromo,3800);
+
+/* INIT */
+function init(){
+  el('statCount').textContent = String(FRAGANCIAS.length);
+  el('tabPerfumesCount').textContent = String(FRAGANCIAS.length);
+  el('tabCombosCount').textContent = String(COMBOS.filter(comboVisible).length);
+
+  populateBrands(); renderArmaGrid(); renderCombos(); renderNotas(); renderBag();
+  cargarAgencias();
+
+  el('armaSearch').addEventListener('input',e=>{ arma.q=e.target.value; renderArmaGrid(); });
+  el('armaBrand').addEventListener('change',e=>{ arma.brand=e.target.value; renderArmaGrid(); });
+  $$('#armaFilters .flt-chip').forEach(b=>b.addEventListener('click',()=>{ arma.flt=b.dataset.flt; $$('#armaFilters .flt-chip').forEach(x=>x.setAttribute('aria-pressed',String(x.dataset.flt===arma.flt))); renderArmaGrid(); }));
+  el('armaResetBtn').addEventListener('click',()=>{ arma.q=''; arma.flt='all'; arma.brand='all'; el('armaSearch').value=''; el('armaBrand').value='all'; $$('#armaFilters .flt-chip').forEach(x=>x.setAttribute('aria-pressed',String(x.dataset.flt==='all'))); renderArmaGrid(); });
+  el('armaAddBtn').addEventListener('click',addSelectedToBag);
+  el('armaBarAdd').addEventListener('click',addSelectedToBag);
+
+  el('openBagHeader').addEventListener('click',openBag);
+  el('closeBagBtn').addEventListener('click',closeBag);
+  el('bagDrawer').addEventListener('click',e=>{ if(e.target===el('bagDrawer')) closeBag(); });
+  el('toastBagBtn').addEventListener('click',()=>{ el('statusToast').classList.remove('show'); openBag(); });
+  el('emptyBagBtn').addEventListener('click',()=>{ bag=[]; entrega.modo=''; entrega.punto=''; entregaConfirmada=false; el('shalomReview').classList.add('hidden'); el('contraReview').classList.add('hidden'); saveBag(); renderBag(); renderEntrega(true); updateArmaSum(); });
+  el('waSendBtn').addEventListener('click',sendWhatsApp);
+  el('bagGoDelivery').addEventListener('click',()=>{
+    const sc = el('bagScroll'), box = el('entregaBox');
+    if(sc && box) sc.scrollTo({top: Math.max(0, box.offsetTop - 8), behavior: 'smooth'});
+  });
+
+  const video=el('procesoVideo'); if(video){ video.addEventListener('error',()=>{ el('videoFallback').classList.remove('hidden'); video.style.display='none'; }); }
+  const splash=el('splash'); if(splash){ setTimeout(()=>{ splash.classList.add('done'); }, 1400); }
+
+  document.addEventListener('keydown',e=>{ if(e.key==='Escape'){ if(el('quickViewModal').classList.contains('is-open')) closeQv(); if(el('bagDrawer').classList.contains('is-open')) closeBag(); } });
+}
+if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',init);
+else init();
+</script>
+</body>
+</html>
